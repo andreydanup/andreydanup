@@ -1,0 +1,72 @@
+=== 04 — "FOTO TARGET" (one image, every shot) ===
+6-second animated spy-film insert, 4:3 aspect ratio, ONE continuous shot, no cuts. No dialogue, nobody speaks, no lip movement. Visual metaphor: one single picture becomes the target that every shot follows.
+
+STYLE: Every frame looks like a hand-painted gouache illustration in motion, NOT clean vector art, NOT flat cartoon, NOT 3D, NOT photoreal. Heavy, clearly visible dry-brush strokes and rough paint texture on every surface — cork, paper, red string, brass, wood, skin, hair and suit fabric — with broken painterly edges. Exaggerated graphic proportions: massive boxy shoulders, oversized suit, small head, sharp angular jaw, heavy brows. Low-key night lighting: a dark secret briefing room lit only by one green-shaded desk lamp, warm amber pool of light, deep black shadows, strong chiaroscuro, subtle film grain. Classic 1960s British spy-thriller mood: secret, precise, ice-cool.
+
+MOTION: Slow, weighty and precise. The camera carries the drama with one smooth, slow pull-back. Painted texture stays locked to surfaces, no flicker.
+
+THE AGENT: Tall lean man, tousled swept-back dark auburn-brown hair, heavy angular brows, narrow hooded eyes, long straight nose, chiseled stubbled jaw, sly half-smirk. Oversized charcoal-black suit with huge structured shoulders, white shirt open at the collar, no tie, steel wristwatch.
+
+LOCATION: A secret 1960s briefing room at night: a huge cork mission board covering the whole wall.
+
+SHOT (0–6s): Starts as an extreme close-up on the dark cork board in the lamp light, horizon level. At 0.5s the Agent's hand enters frame and places one small hand-painted picture of a colourful cartoon landscape in the exact centre of the board, then presses a brass pushpin into it — click. Hold one beat. At 2s the camera slowly pulls straight back: from that one pin, tight red strings stretch outward in every direction to dozens of small storyboard cards pinned across the whole wall, every card connected to the centre picture. By 5s the whole wall is revealed like a spider web of red string, and the Agent stands in the right foreground in half silhouette, hands in his pockets, looking at the board with a faint satisfied smirk. Hold to the end.
+
+AUDIO: AMBIENT SOUND ONLY — NO MUSIC, no dialogue, no voice. Quiet room tone, the soft buzz of the desk lamp, a crisp pushpin click at 1s, the faint creak of string pulling tight, a distant clock ticking.
+
+AVOID: music, dialogue, speaking, lip movement, voice, readable text, letters, words on cards, logos, cuts, extra shots, camera shake, dutch angle, tilted horizon, clean vector art, flat cartoon, 3D render, photoreal, bright lighting, flat even lighting, rubbery limbs, extra fingers, morphing hands, flickering texture, subtitles, watermark, black bars.
+
+
+=== 05 — "BUKU SANDI" (the words + one skill for any chatbot) ===
+6-second animated spy-film insert, 4:3 aspect ratio, ONE continuous shot, no cuts. No dialogue, nobody speaks, no lip movement. Visual metaphor: a secret codebook full of the right words, and one code card that brings any machine to life.
+
+STYLE: Every frame looks like a hand-painted gouache illustration in motion, NOT clean vector art, NOT flat cartoon, NOT 3D, NOT photoreal. Heavy, clearly visible dry-brush strokes and rough paint texture on every surface — leather, paper, brass, steel, glowing valves, skin, hair and suit fabric — with broken painterly edges. Exaggerated graphic proportions: massive boxy shoulders, oversized suit, small head, sharp angular jaw, heavy brows. Low-key lighting: a dark cipher room, warm amber lamp light on the desk, and the machines glowing soft green; deep black shadows, strong chiaroscuro, subtle film grain. Classic 1960s British spy-thriller mood: secret, clever, ice-cool.
+
+MOTION: Slow, weighty and precise hand actions; the machines react with crisp mechanical movement. One smooth slow camera move. Painted texture stays locked, no flicker.
+
+THE AGENT: Tall lean man, tousled swept-back dark auburn-brown hair, heavy angular brows, narrow hooded eyes, long straight nose, chiseled stubbled jaw. Oversized charcoal-black suit with huge structured shoulders, white shirt open at the collar, no tie, steel wristwatch.
+
+LOCATION: A secret 1960s cipher room at night. A desk with a black leather attaché case; behind it, a wall of three very different vintage machines side by side: a valve radio set, a teletype machine, and a big computer cabinet with tape reels.
+
+SHOT (0–6s): Starts on a close shot of the leather attaché case on the desk, horizon level. At 0.3s the Agent's hands flip the two brass latches — click, click — and open the lid: inside lies a thick leather codebook whose pages are filled with small hand-drawn sketches of brushes, lines and painted skies (no readable words). He pulls a single brass punch card from a slot in the book. At 2.5s the camera slowly cranes up and back to reveal the wall of three different machines. He slides the brass card into the slot of the middle machine — clunk. A beat of silence. At 4s all three machines come alive at once: the radio dials glow green, the teletype starts clattering, the computer's tape reels begin to spin and its rows of lights blink. The Agent stands back, straightens his cuff, faint smirk. Hold to the end.
+
+AUDIO: AMBIENT SOUND ONLY — NO MUSIC, no dialogue, no voice. Quiet room tone, two crisp latch clicks at 0.3s, paper rustle, a heavy mechanical clunk at 3.3s, a short silence, then at 4s a rising electrical hum, teletype clatter, tape reels whirring and relay clicks.
+
+AVOID: music, dialogue, speaking, lip movement, voice, readable text, letters, words on paper or cards, logos, brand names, modern computers, screens with text, cuts, extra shots, camera shake, dutch angle, tilted horizon, clean vector art, flat cartoon, 3D render, photoreal, bright lighting, flat even lighting, extra fingers, morphing hands, machines morphing, flickering texture, subtitles, watermark, black bars.
+
+
+=== 06 — "CERMIN PENYAMARAN" (drawn, not rendered) ===
+6-second animated spy-film insert, 4:3 aspect ratio, ONE continuous shot, no cuts. No dialogue, nobody speaks, no lip movement. Visual metaphor: the Agent's reflection changes from a glossy computer-rendered look to a hand-painted look.
+
+STYLE: The whole frame is a hand-painted gouache illustration in motion, NOT clean vector art, NOT flat cartoon, NOT photoreal. Heavy, clearly visible dry-brush strokes and rough paint texture on every surface — velvet, dark wood, gilded mirror frames, skin, hair and suit fabric — with broken painterly edges. THE ONE EXCEPTION: at the start, the reflection inside the mirror alone looks like a smooth, glossy, plastic 3D computer render of the Agent — shiny skin, perfect clean gradients, no brush strokes at all — so the contrast with the painted world is obvious. Exaggerated graphic proportions: massive boxy shoulders, oversized suit, small head, sharp angular jaw, heavy brows. Low-key lighting: one warm amber spotlight from above, deep red velvet curtains, black shadows, strong chiaroscuro, subtle film grain. Classic 1960s British spy-thriller mood: elegant, witty, ice-cool.
+
+MOTION: Slow, weighty and precise. Micro-acting only: a slow frown, a slow approving smirk. The camera makes one very slow push-in. Painted texture stays locked, no flicker.
+
+THE AGENT: Tall lean man, tousled swept-back dark auburn-brown hair, heavy angular brows, narrow hooded eyes, long straight nose, chiseled stubbled jaw. Oversized charcoal-black suit with huge structured shoulders, white shirt open at the collar, no tie, steel wristwatch.
+
+LOCATION: A secret 1960s disguise room behind a gentleman's tailor shop: red velvet curtains, a tall three-panel gilded tailor's mirror, a dark wooden floor.
+
+SHOT (0–6s): Over-the-shoulder shot from just behind the Agent's left shoulder, horizon level, looking into the tall mirror; his painted back and shoulder fill the left edge of the frame, his reflection is centred in the mirror, full head with headroom. At the start, his reflection is the glossy, plastic 3D-rendered version of himself. He adjusts his cufflink, looks at the reflection and slowly frowns, unimpressed. At 2.5s a gloved tailor's hand from the edge of frame sweeps a dark velvet cloth across the mirror like a magician. At 3.2s the cloth is pulled away: the reflection is now perfectly hand-painted gouache, with brush strokes and rough texture, matching the painted Agent exactly. A beat. He gives a slow, approving smirk at his painted reflection. Hold to the end.
+
+AUDIO: AMBIENT SOUND ONLY — NO MUSIC, no dialogue, no voice. Quiet room tone, the soft click of a cufflink, a velvet cloth whooshing at 2.5s and snapping away at 3.2s, a faint creak of the floorboards.
+
+AVOID: music, dialogue, speaking, lip movement, voice, the painted Agent becoming 3D, the 3D look anywhere except the reflection at the start, reflection not matching his pose, extra people in the mirror, readable text, logos, cuts, extra shots, camera shake, dutch angle, tilted horizon, cropped head, clean vector art, flat cartoon, photoreal, bright flat lighting, extra fingers, morphing face, flickering texture, subtitles, watermark, black bars.
+
+
+=== 07 — "LAPANGAN LATIHAN" (stretch the jumps, exaggerate, on twos) ===
+6-second animated spy-film insert, 4:3 aspect ratio, ONE continuous shot, no cuts. No dialogue, nobody speaks, no lip movement. Visual metaphor: the Agent trains a recruit — "the model" — to stop moving like a real person and move like a real cartoon.
+
+STYLE: Every frame looks like a hand-painted gouache illustration in motion, NOT clean vector art, NOT 3D, NOT photoreal. Heavy, clearly visible dry-brush strokes and rough paint texture on every surface — concrete, wooden crates, canvas, steel beams, skin, hair and clothing — with broken painterly edges. Exaggerated graphic proportions: massive boxy shoulders, small heads, sharp angular jaws, heavy brows. Night lighting: a dark secret training hangar lit by two hard white searchlights crossing in the haze, deep black shadows, strong chiaroscuro, subtle film grain. Classic 1960s British spy-thriller mood: tough, playful, ice-cool.
+
+MOTION — TWO DIFFERENT STYLES IN ONE SHOT, this contrast is the whole point: JUMP 1 (0–2.5s) is stiff, small and realistic, like a real person — no stretch, no exaggeration, boring. JUMP 2 (3.2–6s) is a real cartoon jump: a big squashed anticipation crouch, the body stretches long like rubber in the air with a painted motion smear, a squash on landing, then a bold heroic pose — animated on twos, snapping crisply from pose to pose. The camera stays locked off.
+
+THE AGENT: Tall lean man, tousled swept-back dark auburn-brown hair, heavy angular brows, narrow hooded eyes, long straight nose, chiseled stubbled jaw. Oversized charcoal-black suit with huge structured shoulders, white shirt open at the collar, no tie, steel wristwatch. He holds a silver stopwatch and a whistle.
+
+THE RECRUIT: A young lean man in a plain grey training sweatsuit and white sneakers, short dark hair. Never speaks.
+
+LOCATION: A secret 1960s training hangar at night: concrete floor, two stacks of wooden crates two metres apart, punching bags hanging in the dark, steel roof beams, searchlight beams cutting through haze.
+
+SHOT (0–6s): Wide side view, camera locked off at chest height, horizon level, the two crate stacks in the centre, the Agent standing on the right in the foreground with his stopwatch, everyone fully in frame. At 0.5s the recruit does JUMP 1 from the left crates to the right crates: a small, stiff, realistic hop. He lands flat. The Agent looks at the stopwatch, unimpressed, and blows his whistle once at 2.5s. At 3.2s the recruit does JUMP 2 back toward the left crates: a huge squashed crouch, then he launches, his body stretching long like rubber across the searchlight beam with a painted speed smear, snapping pose to pose on twos, lands in a squash and pops up into a bold heroic pose with arms wide. At 5.3s the Agent clicks the stopwatch and gives a slow approving nod and a faint smirk. Hold to the end.
+
+AUDIO: AMBIENT SOUND ONLY — NO MUSIC, no dialogue, no voice. Hangar room tone with a low echo, a dull thud of the first landing at 1.5s, one sharp whistle blast at 2.5s, a springy whoosh of the second jump at 3.4s, a solid punchy landing at 4.6s, a crisp stopwatch click at 5.3s.
+
+AVOID: music, dialogue, speaking, lip movement, voice, both jumps looking the same, the first jump being cartoony, the second jump being realistic, fighting, weapons, injury, readable text, logos, cuts, extra shots, camera shake, dutch angle, tilted horizon, characters cut off at frame edge, clean vector art, 3D render, photoreal, bright flat lighting, extra limbs, morphing bodies, extra fingers, flickering texture, subtitles, watermark, black bars.

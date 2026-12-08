@@ -63,3 +63,4 @@ Chronology: HQ board -> armoury -> villa door -> vault (06) -> balcony leap (07)
 
 - 05c password-at-the-door is dropped (not catchy). Line 05 second half = 05d "SATU KUNCI SEMUA PINTU": one gold gadget opens every lock in the Baron's corridor in rhythm; the last chained door leads into the Baron's study -> 06 painting/vault.
 - 05d dropped (not dramatic enough). Line 05 second half = 05e "KORIDOR LASER": the gadget's powder reveals the red beams, he slips through in slow motion, then one touch kills every beam -> the door to the Baron's study -> 06.
+- 05e dropped. Line 05 second half = 05f "GANTI PLAT": in the HQ garage, a secret dashboard switch spins the number plate, then he drives off to the villa. Flow: board -> armoury -> plate swap/depart -> 06 villa vault.

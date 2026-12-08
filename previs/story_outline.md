@@ -25,7 +25,7 @@ The hook IS the climax: an in-medias-res opening. "Wanna know how to do it?" ope
 
 ## Edit notes
 - An optional title card "EARLIER THAT NIGHT" (CapCut) between HOOK and 04 makes the flashback read clearly.
-- 04c armoury: not approved, not used.
+- 04c armoury: APPROVED (see v3 update below).
 
 
 ---
@@ -45,3 +45,13 @@ Non-speaking extras (Baron's guard, the men in the sedans) stay.
 | 07 | VO | The vault opens; he takes the black dossier with the red wax seal. Alarm light. He leaps off the balcony in a stretched cartoon jump and slides across the bonnet of the coupe. Sedan headlights flare -> into the HOOK. |
 | CLOSER 08 | Agent on camera | Dawn cliff lay-by. He is alone in the coupe with the dossier on the dashboard and says the line to camera. |
 | CTA 09 | Agent on camera (or handler voice) | He holds the dossier up to the lens, red seal forward. |
+
+
+## v3 update — armoury clip APPROVED
+The armoury goes on line 05, split in two halves:
+- "Then write the words professional animators use, like cel-shaded, hand-drawn lines and painted backgrounds" -> TYPEWRITER: he types the forged invitation and seals it in red wax (trim to about 4s).
+- "They are all in this skill that you can use with any chatbot" -> ARMOURY (approved): the secret room where EVERYTHING is in one place; he picks his pistol and racks it. Gearing up before the job.
+
+Approved so far: HOOK, 04 board, 05b armoury.
+Still to make: 05a typewriter, 06 painting/vault, 07 balcony leap, CLOSER 08, CTA 09.
+The villa-gate guard shot is dropped to keep the clip count down; the invitation is enough to imply how he gets in.

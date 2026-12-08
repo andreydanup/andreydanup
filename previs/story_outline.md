@@ -26,3 +26,22 @@ The hook IS the climax: an in-medias-res opening. "Wanna know how to do it?" ope
 ## Edit notes
 - An optional title card "EARLIER THAT NIGHT" (CapCut) between HOOK and 04 makes the flashback read clearly.
 - 04c armoury: not approved, not used.
+
+
+---
+# v3 — ONE MAIN CHARACTER ONLY (the Agent)
+Character 2's lines stay in the script, but they become a VOICE ONLY. They can be said by:
+(a) the Agent himself, with 09 changed to "...and I'll send you the skill", or
+(b) an unseen handler on the car radio or earpiece.
+There is no second on-screen character, so no new character sheet is needed.
+Non-speaking extras (Baron's guard, the men in the sedans) stay.
+
+| # | Line | Scene |
+|---|------|-------|
+| HOOK (done) | 02 / 03 | Coast-road chase, oil slick. |
+| 04 (approved) | VO | Flashback: HQ board, Baron crossed out. |
+| 05 | VO | He types a forged invitation and seals it in red wax. -> At the villa gate the giant guard breaks the seal, reads it and steps aside. |
+| 06 | "make me look drawn, not rendered" (VO) | Baron's study. A big hand-PAINTED oil portrait of Baron hangs over the fireplace. The Agent swings the painting aside on its hinges and reveals a steel vault, then cracks the dial by ear. Metaphor: "drawn" = the painting. |
+| 07 | VO | The vault opens; he takes the black dossier with the red wax seal. Alarm light. He leaps off the balcony in a stretched cartoon jump and slides across the bonnet of the coupe. Sedan headlights flare -> into the HOOK. |
+| CLOSER 08 | Agent on camera | Dawn cliff lay-by. He is alone in the coupe with the dossier on the dashboard and says the line to camera. |
+| CTA 09 | Agent on camera (or handler voice) | He holds the dossier up to the lens, red seal forward. |

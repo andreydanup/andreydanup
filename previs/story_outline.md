@@ -62,3 +62,4 @@ Line 05: first half = ARMOURY (approved; the hand glides past the items while th
 Chronology: HQ board -> armoury -> villa door -> vault (06) -> balcony leap (07) -> chase (HOOK) -> dawn (CLOSER).
 
 - 05c password-at-the-door is dropped (not catchy). Line 05 second half = 05d "SATU KUNCI SEMUA PINTU": one gold gadget opens every lock in the Baron's corridor in rhythm; the last chained door leads into the Baron's study -> 06 painting/vault.
+- 05d dropped (not dramatic enough). Line 05 second half = 05e "KORIDOR LASER": the gadget's powder reveals the red beams, he slips through in slow motion, then one touch kills every beam -> the door to the Baron's study -> 06.

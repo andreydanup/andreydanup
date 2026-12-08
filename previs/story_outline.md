@@ -60,3 +60,5 @@ The villa-gate guard shot is dropped to keep the clip count down; the invitation
 ## v3 update 2 — typewriter dropped (not Bond enough)
 Line 05: first half = ARMOURY (approved; the hand glides past the items while the VO lists "cel-shaded, hand-drawn lines, painted backgrounds"); second half = 05c "KATA SANDI": he arrives at the Baron's villa in the silver coupe and whispers the password to the giant doorman; the doors swing open into the party.
 Chronology: HQ board -> armoury -> villa door -> vault (06) -> balcony leap (07) -> chase (HOOK) -> dawn (CLOSER).
+
+- 05c password-at-the-door is dropped (not catchy). Line 05 second half = 05d "SATU KUNCI SEMUA PINTU": one gold gadget opens every lock in the Baron's corridor in rhythm; the last chained door leads into the Baron's study -> 06 painting/vault.

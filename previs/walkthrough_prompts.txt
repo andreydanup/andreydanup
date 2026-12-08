@@ -252,3 +252,33 @@ SHOT 2 (3–6s) — THE PLATE. Hard cut to a low close shot behind the car at bu
 AUDIO: AMBIENT SOUND ONLY — NO MUSIC. Quiet garage hum, a dripping pipe; at 0.4s the smooth wooden slide of the panel; at 1.2s a crisp metal toggle click; at 3.2s a sharp mechanical whirr and a solid clack as the plate locks in place; at 4.4s an engine roaring to life, deep exhaust rumble, tyres squeaking on concrete, the engine sound echoing away up the ramp.
 
 AVOID: readable text, readable letters or numbers on the plates, logos, brand names, badges, looking at the camera, eye contact with the lens, posing for the camera, music, dialogue, speaking, lip movement, red button, weapons, guns, other people, other cars, the plate morphing instead of spinning, the car changing colour, the car changing shape, convertible, modern car, screens, more than 2 shots, extra cuts, camera shake, dutch angle, tilted horizon, suit changing colour, brown jacket, extra fingers, morphing hands, flickering texture, clean vector art, flat cartoon, 3D render, photoreal, flat even lighting, slow dissolve, crossfade, subtitles, watermark, black bars.
+
+
+=== 05f v2 — "GANTI PLAT" (fix: off-centre opening angle, close-up on the switch, readable plates) ===
+6-second animated spy-film insert, 4:3 aspect ratio, ONLY 3 SHOTS with two hard cuts. No dialogue, nobody speaks, no lip movement. Simple and cool: in a secret underground garage, the Agent sits in his silver sports coupe ready to leave; close-up — he slides open a hidden wooden panel in the dashboard and flips a secret switch; outside, the number plate spins around and becomes a different plate, then the car roars off. Candid, observational: he never looks at the camera.
+
+STYLE: Every frame looks like a hand-painted gouache illustration in motion, NOT clean vector art, NOT flat cartoon, NOT 3D, NOT photoreal. Heavy, clearly visible dry-brush strokes and rough paint texture on every surface — silver car paint, chrome, walnut dashboard, red leather seats, concrete, skin, hair and suit fabric — with broken painterly edges. Exaggerated graphic proportions: massive boxy shoulders, oversized suit, small head, sharp angular jaw, heavy brows. Low-key night lighting: a dark concrete garage lit by one hanging industrial lamp, a warm amber pool of light on the car, deep black shadows, the glow of the dashboard dials on his face, red tail-light glow. Strong chiaroscuro, hard rim light on the car's chrome and his shoulders, subtle film grain. Classic 1960s British spy-thriller mood: smooth, secret, ice-cool.
+
+COMPOSITION: Dynamic, cinematic, asymmetrical framing in shots 1 and 2 — strong diagonals, the subject on a third of the frame, never flat side-on, never dead-centre. Horizon always level, no dutch angle.
+
+MOTION: Calm, precise, unhurried. Each action is clear and finished before the next. The plate spins with a crisp mechanical snap. Candid, observational, like a hidden camera: the Agent never looks at the camera, never acknowledges it — his eyes stay on the dashboard and the ramp ahead. Painted texture stays locked to surfaces, no flicker.
+
+THE AGENT: Tall lean man, tousled swept-back dark auburn-brown hair, heavy angular brows, narrow hooded eyes, long straight nose, chiseled stubbled jaw. Oversized charcoal-black suit with huge structured shoulders, crisp white shirt open at the collar, no tie, steel wristwatch. The suit stays charcoal-black the whole time and never changes colour.
+
+THE CAR: The same silver 1960s British sports coupe as in the chase: long bonnet, round headlights, chrome bumpers, red leather seats, a polished walnut dashboard with round chrome dials and a hidden sliding wooden panel in the centre. The number plate sits in a chrome frame under the rear bumper.
+
+THE PLATES (clear, sharp, readable, bold blocky characters):
+- BEFORE: a black plate with big white characters "BRN 616".
+- AFTER: a bright yellow plate with big black characters "AGT 9".
+
+LOCATION: A secret underground concrete garage at night, one hanging lamp, a ramp leading up into darkness.
+
+SHOT 1 (0–1.8s) — LOW THREE-QUARTER, OUTSIDE THE CAR. Camera low outside the car at the front-left corner, at headlight height, looking up and across the long silver bonnet toward the driver's open side window; the bonnet runs diagonally from the lower-left corner of frame toward the upper right; the Agent sits behind the wheel in the upper-right third, his face lit by the warm glow of the dials, the hanging lamp glaring in the top-left corner. He settles both hands on the wheel, eyes on the ramp ahead. Very slow push-in.
+
+SHOT 2 (1.8–3.2s) — EXTREME CLOSE-UP, THE SWITCH. Hard cut to an extreme close-up on the walnut dashboard at an angle, the chrome dial in soft focus in the top-left, the hidden wooden panel on the right third. His fingers (steel watch on the wrist) slide the wooden panel open, revealing a row of three small chrome toggle switches; at 2.6s his index finger flips the middle switch down — CLICK. A tiny glint of light on the chrome.
+
+SHOT 3 (3.2–6s) — THE PLATE. Hard cut to a low shot behind the car at bumper height, horizon level, the rear of the silver coupe filling the frame, red tail lights glowing, the black plate "BRN 616" clearly readable in its chrome frame. At 3.4s the plate spins around in its chrome frame with a sharp mechanical whirr — a full turn — and snaps to a stop: now a bright yellow plate "AGT 9", clearly readable. At 4.4s the exhaust coughs a puff of smoke, the engine roars and the car pulls away up the ramp into the dark, tail lights shrinking. Hold on the empty garage at the end.
+
+AUDIO: AMBIENT SOUND ONLY — NO MUSIC. Quiet garage hum, a dripping pipe; at 1.9s the smooth wooden slide of the panel; at 2.6s a crisp metal toggle click; at 3.4s a sharp mechanical whirr and a solid clack as the plate locks in place; at 4.4s an engine roaring to life, deep exhaust rumble, tyres squeaking on concrete, the engine sound echoing away up the ramp.
+
+AVOID: flat side-on profile shot, dead-centre symmetrical framing in shots 1 and 2, blurry plates, scrambled characters on the plates, extra text, logos, brand names, badges, looking at the camera, eye contact with the lens, posing for the camera, music, dialogue, speaking, lip movement, red button, weapons, guns, other people, other cars, the plate morphing instead of spinning, the car changing colour, the car changing shape, convertible, modern car, screens, more than 3 shots, extra cuts, camera shake, dutch angle, tilted horizon, suit changing colour, brown jacket, extra fingers, morphing hands, flickering texture, clean vector art, flat cartoon, 3D render, photoreal, flat even lighting, slow dissolve, crossfade, subtitles, watermark, black bars.

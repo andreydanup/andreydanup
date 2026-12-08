@@ -30,5 +30,5 @@ One night, one mission. Every clip hands an object or a person to the next clip,
 | CLOSER 08 | Char 1: "And that's what makes it look hand-made." | Dawn on the same coast road. The silver coupe is driving and Contact is in the passenger seat. The Agent says the line to camera. | Bookend: it opens and closes on the same road. |
 | CTA 09 | Char 2: "Comment ANIMATION and he'll send you the skill..." | Same car. Contact holds up the envelope with the red wax seal (the "skill" from 05) to camera. The Agent smirks beside her. | The envelope = the skill. |
 
-## Optional
-- 04c armoury: an extra B-roll before 07 (prep before going in), if the timing allows.
+## Not used
+- 04c armoury: not approved. Line 04 is already covered by the approved target-board clip, so the story does not need the armoury.

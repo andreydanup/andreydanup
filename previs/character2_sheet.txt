@@ -1,0 +1,17 @@
+=== CHARACTER 2 — "THE CONTACT" — CHARACTER SHEET (image prompt) ===
+Character turnaround model sheet of one original female spy character, 4:3 aspect ratio, plain warm light-grey painted paper background, no text, no labels, no letters, no logos.
+
+STYLE: Hand-painted gouache illustration, NOT clean vector art, NOT flat cartoon, NOT 3D, NOT photoreal. Heavy, clearly visible dry-brush strokes and rough paint texture on skin, hair, silk and gloves, broken painterly edges, uneven brushy shadow shapes. Exaggerated graphic 1960s spy-film proportions: very long legs, long elegant neck, narrow waist, small head, sharp angular features. Strong side light from the left with a hard warm rim light, deep shadows, strong chiaroscuro, subtle film grain. Same painterly style as a 1960s British spy-thriller poster.
+
+THE CHARACTER — "THE CONTACT": A tall, slim, elegant woman in her late twenties, ice-cool and dangerous. Platinum-blonde hair in a sculpted 1960s bouffant updo with one side-swept wave of fringe over her right brow. Sharp, high cheekbones, a narrow pointed chin, a small straight nose. Heavy-lidded almond-shaped emerald-green eyes with a sharp black winged cat-eye liner, dark arched brows, a small beauty mark under her left eye. Deep crimson lipstick. Small pearl drop earrings. She wears a floor-length emerald-green silk evening gown with a high halter neckline, bare shoulders and a slit up one side, long black satin opera gloves above the elbow, a thin gold bracelet over the left glove. Black pointed heels.
+
+LAYOUT (one character only, the same woman in every drawing, identical face, hair, dress and colours):
+- Top row, left to right, full body standing, evenly spaced: front view, three-quarter view, side profile, back view (showing the updo and the back of the halter gown).
+- Bottom row: four head-and-shoulders close-ups of her face: cold neutral stare; slow sly half-smile; one eyebrow raised; a sideways glance over her bare shoulder.
+- Bottom right: two small detail drawings: her gloved hand holding a small brass key; her gloved hand holding a black eyeliner pencil.
+
+AVOID: more than one character, different faces between views, inconsistent hair colour, black hair, bob haircut, brown hair, blue dress, red dress, modern clothes, sunglasses, guns, weapons, text, labels, letters, numbers, logos, watermark, clean vector art, flat cartoon, anime style, 3D render, photoreal, plastic skin, extra fingers, extra limbs, deformed hands, cropped head, cropped feet, busy background.
+
+
+=== CHARACTER 2 — LOCK TEXT (paste into every video prompt) ===
+THE CONTACT: Tall, slim, elegant woman in her late twenties, ice-cool. Platinum-blonde 1960s bouffant updo with one side-swept wave of fringe over her right brow, high sharp cheekbones, narrow pointed chin, heavy-lidded emerald-green eyes with sharp black winged cat-eye liner, dark arched brows, small beauty mark under her left eye, deep crimson lipstick, small pearl drop earrings. Floor-length emerald-green silk halter evening gown with bare shoulders, long black satin opera gloves above the elbow, thin gold bracelet over the left glove. Her hair stays platinum-blonde and her dress stays emerald-green the whole time. Voice (when she speaks): smooth, low, velvety British alto, dry and amused.

@@ -70,3 +70,25 @@ SHOT (0–6s): Wide side view, camera locked off at chest height, horizon level,
 AUDIO: AMBIENT SOUND ONLY — NO MUSIC, no dialogue, no voice. Hangar room tone with a low echo, a dull thud of the first landing at 1.5s, one sharp whistle blast at 2.5s, a springy whoosh of the second jump at 3.4s, a solid punchy landing at 4.6s, a crisp stopwatch click at 5.3s.
 
 AVOID: music, dialogue, speaking, lip movement, voice, both jumps looking the same, the first jump being cartoony, the second jump being realistic, fighting, weapons, injury, readable text, logos, cuts, extra shots, camera shake, dutch angle, tilted horizon, characters cut off at frame edge, clean vector art, 3D render, photoreal, bright flat lighting, extra limbs, morphing bodies, extra fingers, flickering texture, subtitles, watermark, black bars.
+
+
+=== 05b — "MESIN TIK RAHASIA" (write the words -> sealed into one skill) ===
+6-second animated spy-film insert, 4:3 aspect ratio, ONLY 2 SHOTS with one hard cut. No dialogue, nobody speaks, no lip movement. Simple and sharp: late at night the Agent types a secret message on a vintage typewriter, rips the sheet out, folds it into an envelope and seals it with red wax — the secret words, sealed and ready to send anywhere.
+
+STYLE: Every frame looks like a hand-painted gouache illustration in motion, NOT clean vector art, NOT flat cartoon, NOT 3D, NOT photoreal. Heavy, clearly visible dry-brush strokes and rough paint texture on every surface — black enamel typewriter, chrome keys, paper, red wax, brass, wood, skin, hair and suit fabric — with broken painterly edges. Exaggerated graphic proportions: massive boxy shoulders, oversized suit, small head, sharp angular jaw, heavy brows. Low-key night lighting: a dark secret office lit only by one green-shaded desk lamp, a warm amber pool of light on the desk, deep black shadows, cold blue moonlight through window blinds throwing hard stripes across the background, strong chiaroscuro, subtle film grain. Classic 1960s British spy-thriller mood: precise, secret, ice-cool.
+
+MOTION: Fast, crisp and confident typing — the typebars snap up and strike hard, the carriage jumps along with each letter. Every other action is slow, weighty and deliberate. Painted texture stays locked to surfaces, no flicker.
+
+THE AGENT: Tall lean man, tousled swept-back dark auburn-brown hair, heavy angular brows, narrow hooded eyes, long straight nose, chiseled stubbled jaw. Oversized charcoal-black suit with huge structured shoulders, crisp white shirt open at the collar, no tie, steel wristwatch. The suit stays charcoal-black the whole time and never changes colour.
+
+PROPS: one heavy black 1960s manual typewriter with round chrome-rimmed keys; one sheet of white paper; one plain cream envelope; one stick of red sealing wax and one brass seal stamp; the green-shaded desk lamp. Nothing else on the desk.
+
+LOCATION: A dark wooden desk in a secret 1960s office at night, window blinds behind.
+
+SHOT 1 (0–3s) — CLOSE-UP ON THE TYPEWRITER. Low close shot at desk level from the front-left of the typewriter, horizon level, slow steady push-in. The Agent's two hands type fast and precisely; the round keys press down, the metal typebars snap up and strike the paper, the carriage slides left in jumps. Lines of typed marks appear on the paper but are too small and blurred to read. At 2.4s the carriage reaches the end — ding — and his right hand slams the return lever, the carriage shoots back across.
+
+SHOT 2 (3–6s) — THE SEAL. Hard cut to a medium shot, slightly high angle, horizon level: the Agent seated at the desk, from mid-chest up, face half in lamp light, half in shadow, the typewriter in front of him. At 3.1s he rips the sheet out of the typewriter in one sharp pull. He folds it once with two fingers and slides it into the cream envelope, closes the flap. At 4.4s he lets a drop of red wax fall onto the flap and presses the brass seal stamp down into it firmly — a deep red wax seal. At 5.2s he lifts the stamp, looks up from under his heavy brows straight into the lens with a faint cold smirk. Hold to the end.
+
+AUDIO: AMBIENT SOUND ONLY — NO MUSIC, no dialogue, no voice. Quiet room tone, the faint buzz of the lamp; from 0s a fast, crisp, rhythmic clatter of typewriter keys; a bright bell ding at 2.4s and the heavy zip-clunk of the carriage return; at 3.1s a sharp paper rip from the roller, paper folding, envelope flap; a soft wax drip at 4.4s and a firm stamp press; then silence and a distant clock ticking.
+
+AVOID: music, dialogue, speaking, lip movement, voice, readable text, letters, words, numbers, logos, symbols on the wax seal, computers, screens, modern objects, more than 2 shots, extra cuts, camera shake, dutch angle, tilted horizon, suit changing colour, brown jacket, extra typewriters, extra envelopes, paper appearing from nowhere, keys morphing, the typewriter morphing, extra fingers, morphing hands, flickering texture, clean vector art, flat cartoon, 3D render, photoreal, bright flat lighting, slow dissolve, crossfade, subtitles, watermark, black bars.

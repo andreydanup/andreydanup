@@ -887,3 +887,29 @@ SHOT 4 (4.6–8s) — THE EXPLOSION, SLOW MOTION. Outside the mansion, camera lo
 AUDIO: No music. Cane whooshes, the Baron's mocking chuckle, a hard cartoon CRACK, a heavy fall; the detonator clattering across the floor and a tiny CLICK, a fast electronic beep; then a slow, stretched, muffled roar with a deep heartbeat thump and glass tinkling in slow motion — then the full-volume BOOM of the explosion, debris raining down.
 
 AVOID: more than 4 shots, dialogue, anyone looking at the camera, henchmen, extra people, the Veteran escaping on screen, the Veteran leaving through the window, the Agent's suit changing colour, the Agent wearing a tie, the Veteran looking different from @image3, the Baron looking different from @image4, people changing faces or clothes, faces swapping between characters, multiple copies of anyone, blood, gore, burning bodies, guns, knives, shooting, realistic human motion, frozen motion, stiff animation, still slow-motion frames, limbs merging, extra limbs, floating face, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, handheld camera, whip pans, text, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.
+
+
+=== 05a v3 — "THE BLUEPRINT" (replaces the casino bar, redo "the action doesn't work" + look judged dirty; VO 05 first sentence: "Then write the words…") ===
+References: @image1 = the Agent's sheet, @image2 = style image (CHAR_1).
+
+@image1 is THE AGENT'S CHARACTER SHEET: copy his face, hair, body and suit exactly — use it only for who he is, never copy the sheet layout, never show several copies of him. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, texture, colour palette and lighting. Do NOT copy anything else from @image2 and never paste any part of either image into the video. Build the new scene described below.
+
+6-second cinematic animated spy-film scene, 4:3 aspect ratio, EXACTLY 3 SHOTS, two hard cuts. No dialogue. Night, a dark, quiet planning room. The Agent unrolls the blueprint of the Baron's mansion and plans the job: with a red pencil he draws his route through the corridors, circles one room and writes "BARON" beside it. Candid: he never looks at the camera.
+
+LOOK — CLEAN AND GRAPHIC: Match @image2's painting style, but keep every frame clean, crisp and uncluttered: large simple shapes, clean confident linework, smooth flat colour areas with soft painted shading, a dark plain background falling into black. Limited palette: deep Prussian-blue blueprint with crisp white lines, one warm pool of light from a single brass desk lamp, and the bright red of his pencil marks as the only accent.
+
+CINEMATOGRAPHY: Classic 1960s spy-thriller framing, one simple smooth camera move per shot as described. Horizon level, no dutch angle.
+
+ANIMATION: Confident, snappy hand-drawn animation; the hands move quickly and precisely, the red line draws on smoothly and clearly. Every object keeps its exact shape from shot to shot.
+
+ONLY THESE THINGS: the Agent, exactly as in @image1 (charcoal-black suit, white shirt open at the collar, no tie); one wide wooden desk; one brass desk lamp; one large blueprint of a mansion floor plan (white lines on deep blue: rooms, corridors, doors, stairs, windows, no printed words); one red pencil. Nothing else on the desk.
+
+SHOT 1 (0–2s) — THE UNROLL. Straight top-down view of the desk, camera slowly sinking toward it. The Agent's hands enter and unroll the blueprint across the whole desk in one quick snap; it slaps flat, the white floor plan glowing under the warm lamp.
+
+SHOT 2 (2–4s) — THE PLANNER. Low-angle medium close-up from the far side of the desk, slow push-in. The Agent leans over the blueprint, the lamp lighting his face from below, eyes narrowed in focus, a faint half-smile, his hand moving the red pencil fast across the paper.
+
+SHOT 3 (4–6s) — THE TARGET. Top-down close-up of the blueprint, camera still. The red pencil draws one bold line from the front gate through the corridors to a room at the back, circles that room twice, and writes "BARON" beside it in big, clear capital letters. The pencil taps a final dot in the circle. Hold.
+
+AUDIO: No music. A quiet room, the soft buzz of the lamp, the crisp rustle and slap of the blueprint, the fast scratch of the pencil, one sharp tap at the end.
+
+AVOID: more than 3 shots, dialogue, the Agent looking at the camera, other people, a woman, a bar, a casino, drinks, cigarettes, clutter, many props, papers everywhere, busy background, bokeh lights, many light sources, dirty texture, grime, smudges, stains, muddy colours, heavy grain, noise, messy linework, the blueprint changing layout, text other than "BARON", misspelled text, printed words on the blueprint, the Agent's suit changing colour, the Agent wearing a tie, the Agent looking different from @image1, multiple copies of the Agent, floating face, a sheet pasted into the frame, guns, frozen motion, stiff animation, morphing hands or face, extra fingers, music, daylight, dutch angle, tilted horizon, shaky cam, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.

@@ -15,6 +15,11 @@ LAYOUT (one character only, the same woman in every drawing, identical face, hai
 AVOID: more than one character, the Agent, a man, different faces between views, inconsistent hair, blonde hair, long hair, updo, red hair, no glasses, sunglasses, evening gown, lab coat, a blue or green coat, modern clothes, guns, weapons, text, labels, letters, numbers, logos, watermark, 3D render, photoreal, plastic skin, oil painting, impasto, anime style, extra fingers, extra limbs, deformed hands, cropped head, cropped feet, busy background.
 
 
+=== SIMPLE LAYOUT (v2 — replaces LAYOUT above; the first sheet had too many panels) ===
+LAYOUT (one character only, the same woman in every drawing): on the left, one large head-and-shoulders portrait of her face with a dry, knowing half-smile; on the right, three full-body standing views, evenly spaced: front view, three-quarter view, back view. Nothing else on the sheet: no extra close-ups, no expressions, no detail drawings.
+Current sheet in use: previs/style_refs/VERA_sheet_simple.png (top row cropped from the first generation).
+
+
 === DR. VERA — LOCK TEXT (paste into every video prompt where she appears) ===
 DR. VERA (Character 2, @image3 = her character sheet): a slim woman in her early thirties; glossy jet-black chin-length 1960s bob with a blunt fringe; thin black cat-eye glasses; large dark-brown eyes; coral-red lipstick; a short crimson-red double-breasted belted wool coat with big black buttons over a black turtleneck; black tights, flat black ankle boots. Her hair stays jet-black, her coat stays crimson-red and her glasses stay on the whole time. Voice (when she speaks): clear, crisp British woman's voice, dry and quick-witted.
 

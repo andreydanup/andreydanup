@@ -1,0 +1,22 @@
+=== CHARACTER 2 — DR. VERA LANE (the kidnapped codebreaker) — CHARACTER SHEET (image prompt) ===
+Attach: @image1 = THE AGENT'S CHARACTER SHEET, @image2 = CHAR_1_agent_medium.png (style image).
+
+@image1 is the Agent's character sheet: use it ONLY as the reference for art style, character-design language and sheet layout — match its exact linework, shading, proportions system, colour treatment, background and the way the views are arranged. Do NOT draw the man from @image1; draw the new woman described below. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, texture, palette and lighting; copy nothing else from it, not its person, room or objects. Draw only ONE character.
+
+Character turnaround model sheet, 4:3 aspect ratio, plain light painted-paper background, no text, no labels, no letters, no logos. The same 1960s British spy-film animation style as the Agent, so the two clearly belong in the same film: clean graphic face shapes, bold angular features, painterly shading.
+
+THE CHARACTER — DR. VERA LANE: A brilliant codebreaker in her early thirties, slim and upright, sharp-witted and quietly brave, never a helpless damsel. Glossy jet-black hair in a sleek, chin-length 1960s bob with a blunt straight fringe just above her brows. An oval face, high cheekbones, a small straight nose, a sharp chin. Large dark-brown eyes behind thin black cat-eye glasses, dark brows, a dry, knowing half-smile. Coral-red lipstick. She wears a short crimson-red double-breasted 1960s wool coat with big black buttons and a wide collar, belted at the waist, over a black turtleneck; black tights and flat black ankle boots. A slim steel wristwatch on her left wrist. Colours never change: jet-black bob, crimson-red coat, black turtleneck, black glasses.
+
+LAYOUT (one character only, the same woman in every drawing, identical face, hair, glasses, coat and colours):
+- Top row, left to right, full body standing, evenly spaced: front view, three-quarter view, side profile, back view (showing the back of the bob and the belted coat).
+- Bottom row: four head-and-shoulders close-ups of her face: calm focused stare; a dry, knowing half-smile; one eyebrow raised over her glasses; looking straight at the viewer, speaking.
+- Bottom right: two small detail drawings: her hand pushing her glasses up her nose; her hand holding a black leather dossier sealed with red wax.
+
+AVOID: more than one character, the Agent, a man, different faces between views, inconsistent hair, blonde hair, long hair, updo, red hair, no glasses, sunglasses, evening gown, lab coat, a blue or green coat, modern clothes, guns, weapons, text, labels, letters, numbers, logos, watermark, 3D render, photoreal, plastic skin, oil painting, impasto, anime style, extra fingers, extra limbs, deformed hands, cropped head, cropped feet, busy background.
+
+
+=== DR. VERA — LOCK TEXT (paste into every video prompt where she appears) ===
+DR. VERA (Character 2, @image3 = her character sheet): a slim woman in her early thirties; glossy jet-black chin-length 1960s bob with a blunt fringe; thin black cat-eye glasses; large dark-brown eyes; coral-red lipstick; a short crimson-red double-breasted belted wool coat with big black buttons over a black turtleneck; black tights, flat black ankle boots. Her hair stays jet-black, her coat stays crimson-red and her glasses stay on the whole time. Voice (when she speaks): clear, crisp British woman's voice, dry and quick-witted.
+
+Video header when both characters are in the shot:
+@image1 is THE AGENT'S CHARACTER SHEET and @image3 is DR. VERA'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of either. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 and never paste any part of any image into the video. Build the new scene described below.

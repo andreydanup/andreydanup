@@ -796,3 +796,29 @@ SHOT 4 (5.6–8s) — THE EXPLOSION. Hard cut outside: wide, low angle from the 
 AUDIO: No music. Whooshes, a rubbery kick THWACK, a cane swish and a flat SLAP of a body on the floor; the Baron's low laugh and the click of the detonator; glass SHATTERING; a split second of silence — then a gigantic BOOM, the roar of the fireball, debris clattering down, the Agent's heavy landing.
 
 AVOID: more than 4 shots, dialogue, anyone looking at the camera, more than two henchmen, extra people, a crowd, henchmen with identical faces, the Agent's suit changing colour, the Agent wearing a tie, the Veteran looking different from @image3, the Baron looking different from @image4, people changing faces or clothes, faces swapping between characters, multiple copies of anyone, the Veteran leaving the room, the Veteran outside, blood, gore, burning bodies, guns, knives, shooting, realistic human motion, floaty or slow-motion movement, frozen motion, stiff animation, limbs merging, extra limbs, floating face, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, text, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.
+
+
+=== 05a v2 — "THE CASINO BAR" (VO 05 first sentence: "Then write the words…"; the Agent receives the mission; armoury follows on the second sentence) ===
+References: @image1 = the Agent's sheet, @image2 = style image (CHAR_1), @image3 = the Baron's sheet (only for the face in the photo).
+
+@image1 is THE AGENT'S CHARACTER SHEET: copy his face, hair, body and suit exactly — use it only for who he is, never copy the sheet layout, never show several copies of him. @image3 is THE BARON'S CHARACTER SHEET: use it ONLY for the face printed in the small photograph — the Baron is never in the room. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 and never paste any part of any image into the video. Build the new scene described below.
+
+6-second cinematic animated spy-film scene, 4:3 aspect ratio, EXACTLY 3 SHOTS, two hard cuts. No dialogue. Night, a glamorous 1960s casino bar. The Agent relaxes at the bar with a glass of whisky. A beautiful, mysterious woman writes something, glides past him and leaves it on the bar next to his glass without a word. He turns it over: a photograph of the Baron with "BARON. TONIGHT." written across it in red ink. Candid: nobody looks at the camera.
+
+STYLE: Match @image2's painting style exactly. Low warm golden light from brass bar lamps, glowing bottles behind the bar, soft blurred casino lights and roulette tables in the background, deep shadows, rich chiaroscuro.
+
+CINEMATOGRAPHY: Classic 1960s spy-thriller framing: low angles, foreground shapes for depth, off-centre compositions. Horizon level, no dutch angle.
+
+ANIMATION: Smooth, confident hand-drawn animation with a cool, unhurried rhythm; everything keeps moving. Every person and object keeps its exact look from shot to shot.
+
+ONLY THESE PEOPLE: THE AGENT, exactly as in @image1 (charcoal-black suit, white shirt open at the collar, no tie); THE WOMAN — tall, elegant and strikingly beautiful, in an emerald-green satin 1960s evening gown, long black opera gloves, crimson lips, her eyes hidden in the shadow of a wide-brimmed black hat tilted low. Blurred guests far in the background only.
+
+SHOT 1 (0–2s) — THE PEN. Close-up in a dim corner of the casino: under the brim of her black hat only her crimson lips and chin are lit. Her gloved hand writes quickly with a black fountain pen, red ink, on something just out of view. She caps the pen with a click.
+
+SHOT 2 (2–4s) — THE DROP. Low-angle medium shot at the bar, the Agent on a bar stool on the right third, swirling a glass of whisky, the glowing bottles behind him. The woman glides past behind him on the left without stopping and, with one gloved hand, lays a small card face-down on the bar right next to his glass. He doesn't turn his head — only his eyes follow her for a moment, a faint half-smile. She is gone into the crowd.
+
+SHOT 3 (4–6s) — THE REVEAL. Tight close-up from above on the polished bar top next to the whisky glass. His fingers flip the card over: a small black-and-white photograph of the Baron's scarred, bald, scowling face (exactly as in @image3), with "BARON. TONIGHT." scrawled boldly across it in fresh red ink, large and clearly readable. He lifts the whisky glass out of frame. Hold on the photo.
+
+AUDIO: No music. Casino murmur, distant roulette wheel and chips, ice clinking in the glass, the scratch of a fountain pen, the click of its cap, the soft rustle of satin and the tap of her heels passing, a card sliding on polished wood.
+
+AVOID: more than 3 shots, dialogue, anyone looking at the camera, the Baron in the room, the woman's full eyes visible, the woman sitting with the Agent, kissing, nudity, revealing clothes, the Agent's suit changing colour, the Agent wearing a tie, the Agent looking different from @image1, misspelled text, extra words on the photo, unreadable text, other text anywhere, multiple copies of anyone, floating face, a sheet pasted into the frame, guns, weapons, smoking, frozen motion, stiff animation, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.

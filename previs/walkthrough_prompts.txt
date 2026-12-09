@@ -709,3 +709,27 @@ SHOT 3 (3.4–6s) — BACK TO BACK, THE LINE. Wide, low angle, camera still, the
 AUDIO: No music. Grunts, a heavy thud of the Agent hitting the panelling, knuckles cracking; a light tap-tap of the cane, a hollow cartoon BONK, a long wooden topple and crash; shoes scuffing as the henchmen circle; the Veteran's line in a deep, gravelly, unhurried British baritone.
 
 AVOID: more than 3 shots, the Baron, more than four henchmen, extra people, the Agent speaking, the Agent looking at the camera, blood, gore, guns, knives, shooting, weapons other than the cane, people changing faces or clothes, faces swapping between characters, the Veteran looking different from @image3, a moustache or beard added to anyone, clothes or hair different from the sheets, multiple copies of anyone, limbs merging, extra limbs, floating face, frozen motion, stiff animation, realistic slow motion, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, text, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.
+
+
+=== 06 v6-8s — "BACK TO BACK" (8-second version) (no Baron yet; the Agent cornered by henchmen, the Veteran's entrance, back-to-back; the Veteran to camera "Like, make me look drawn, not rendered.") ===
+References: @image1 = the Agent's sheet, @image2 = style image (CHAR_1), @image3 = the Veteran's sheet.
+
+@image1 is THE AGENT'S CHARACTER SHEET and @image3 is THE VETERAN'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of either. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 — not its person, face, pose, room, objects or framing — and never paste any part of any image into the video. Build the new scene described below.
+
+8-second cinematic animated spy-film scene, 4:3 aspect ratio, EXACTLY 3 SHOTS, two hard cuts. Night, inside the enemy mansion. The Agent is outnumbered and pinned against the wall by a huge henchman — until the Veteran makes his entrance, drops the brute with one blow of his cane and steps in. The two agents snap back to back, surrounded, and the Veteran says one cool line to the camera.
+
+STYLE: Match @image2's painting style exactly. A dark wood-panelled hall lit by ONE hanging lamp: a hard warm pool of light, deep black shadows, strong chiaroscuro.
+
+ANIMATION: Bold hand-drawn cartoon animation, snappy and exaggerated, with squash and stretch; every move has a clear anticipation, a fast snap and a crisp held pose. Every person keeps his exact face, clothes and count from shot to shot. Horizon level, no dutch angle.
+
+ONLY THESE PEOPLE: the Agent, exactly as in @image1; the Veteran Agent, exactly as in @image3 — same face, same hair, same clothes as his sheet, nothing added or changed, holding a black cane with a silver handle; FOUR henchmen in dark suits: one huge brute and three ordinary ones. Nobody else.
+
+SHOT 1 (0–2.2s) — CORNERED. Medium-wide, camera still, eye level. The Agent is slammed back against the wood panelling, jacket rumpled, out of breath; the huge brute pins him by the collar with one hand and pulls back a giant fist with the other; the three other henchmen close in behind the brute, cracking their knuckles. No way out.
+
+SHOT 2 (2.2–4.4s) — THE ENTRANCE. Medium shot from behind the Agent's shoulder, camera still. The brute's fist is cocked — a silver cane handle taps him politely on the shoulder. He turns his head — BONK: the cane snaps across his head, his eyes cross, and he topples stiff as a plank out of frame, revealing the Veteran standing right behind him under the lamp, calm, straightening his cuff.
+
+SHOT 3 (4.4–8s) — BACK TO BACK, THE LINE. Wide, low angle, camera still, the lamp above. The two agents snap BACK TO BACK in the centre of the light, fists and cane raised, the three henchmen circling them in the shadows. The Veteran turns his eyes STRAIGHT INTO THE CAMERA with a dry, knowing half-smile and says, unhurried: "Like, make me look drawn, not rendered." Clear lip sync. The Agent, back to back with him, keeps his eyes on the henchmen. Hold the back-to-back pose for a beat after the line, the henchmen inching closer.
+
+AUDIO: No music. Grunts, a heavy thud of the Agent hitting the panelling, knuckles cracking; a light tap-tap of the cane, a hollow cartoon BONK, a long wooden topple and crash; shoes scuffing as the henchmen circle; the Veteran's line in a deep, gravelly, unhurried British baritone.
+
+AVOID: more than 3 shots, the Baron, more than four henchmen, extra people, the Agent speaking, the Agent looking at the camera, blood, gore, guns, knives, shooting, weapons other than the cane, people changing faces or clothes, faces swapping between characters, the Veteran looking different from @image3, a moustache or beard added to anyone, clothes or hair different from the sheets, multiple copies of anyone, limbs merging, extra limbs, floating face, frozen motion, stiff animation, realistic slow motion, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, text, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.

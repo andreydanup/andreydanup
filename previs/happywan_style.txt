@@ -21,3 +21,11 @@ VIDEO_EDIT PROMPT — convert an approved Seedance clip into the Happy Wan look
 Restyle this video only. Keep every shot, every cut, every camera move, every composition, every character pose and action, the timing and the mouth movement EXACTLY the same as the source video. Do not add, remove or change anything that happens. Change ONLY the rendering style so it matches the reference image:
 [paste STYLE BLOCK above]
 AVOID: changing the story, changing the camera, extra cuts, new objects, new characters, different face, different hair, suit changing colour, oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, flicker, morphing, subtitles, watermark, black bars.
+
+------------------------------------------------------------
+DECISION: style is locked by the ATTACHED REFERENCE IMAGE (gambar 1).
+The long STYLE block above is no longer used. Every Happy Wan prompt now uses only this short STYLE line:
+------------------------------------------------------------
+STYLE: Match the attached reference image exactly — same hand-painted matte gouache look, same character design, same brushwork, same palette and lighting. Clean graphic faces, loose painterly backgrounds.
+
+Keep in AVOID: oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, different art style.

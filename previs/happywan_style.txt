@@ -1,0 +1,23 @@
+=== HAPPY WAN — STYLE KIT (target look = reference "gambar 1": Agent close-up on the ochre sofa) ===
+
+MODEL SETTINGS (Higgsfield model id: happy_wan)
+- mode: generate (new clips) / video_edit (restyle an existing Seedance clip)
+- aspect ratio 4:3, duration 6 (whole seconds), resolution 720p for tests, 1080p for final
+- references: image_references = [gambar 1 (style + face), 1 clean Agent close-up]. max 50 images.
+  NOTE: start_image cannot be combined with reference images — use references, not start frame.
+- generate_audio: on for new clips (ambient). For video_edit keep the ORIGINAL Seedance audio in CapCut.
+
+------------------------------------------------------------
+STYLE BLOCK — replaces the old gouache STYLE block in every prompt
+------------------------------------------------------------
+STYLE: Match the style of the reference image exactly. A hand-painted 2D animated film in MATTE GOUACHE — it looks like a painted animation frame, NOT an oil painting, NOT impasto, NOT thick paint, NOT 3D, NOT photoreal, NOT clean vector art, NOT glossy. CHARACTERS are drawn with crisp, confident graphic shapes: sharp angular planes on the face, jaw, cheekbones and nose; bold, dark, brush-drawn brows and contour lines; flat matte skin in two or three clear values with hard-edged painted shadow shapes; a warm flush on the cheeks, ears and nose tip; faces stay clean and readable with very little texture. Exaggerated proportions: massive boxy shoulders, small head, long sharp jaw, heavy brows, narrow hooded eyes. BACKGROUNDS are loose and painterly: broad, fast, clearly visible dry-brush strokes and scumbled paint with the paper showing through, simplified shapes, soft edges, less detail than the characters. CARS, METAL AND GLASS are painted with a few flat matte value shapes and one or two sharp painted highlights — no mirror reflections, no glossy chrome render. Limited warm palette — ochre, burnt sienna, warm grey, charcoal-black, off-white — with strong chiaroscuro and deep painted shadows. Motion feels hand-animated: crisp poses, painted texture locked to surfaces, no flicker, no morphing.
+
+ADD TO EVERY AVOID: oil painting, impasto, thick paint strokes, palette-knife texture, painterly noise on faces, glossy reflections, mirror-like chrome, airbrushed gradients, smooth digital shading, plastic skin, 3D render, photoreal.
+
+------------------------------------------------------------
+VIDEO_EDIT PROMPT — convert an approved Seedance clip into the Happy Wan look
+(video_references = [the Seedance clip], image_references = [gambar 1])
+------------------------------------------------------------
+Restyle this video only. Keep every shot, every cut, every camera move, every composition, every character pose and action, the timing and the mouth movement EXACTLY the same as the source video. Do not add, remove or change anything that happens. Change ONLY the rendering style so it matches the reference image:
+[paste STYLE BLOCK above]
+AVOID: changing the story, changing the camera, extra cuts, new objects, new characters, different face, different hair, suit changing colour, oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, flicker, morphing, subtitles, watermark, black bars.

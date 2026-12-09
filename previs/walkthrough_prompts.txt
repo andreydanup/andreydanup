@@ -456,3 +456,23 @@ SHOT 5 (3.5–6s) — SLOW MOTION, THE FLIGHT. Hard cut to a low wide shot besid
 AUDIO: AMBIENT SOUND ONLY — NO MUSIC. Fast ding-ding-ding of the crossing bell and roaring engines from 0s; a long deafening steam whistle at 0.5s; inside the car at 1.1s muffled engine roar; a hard engine scream at 2.9s as the pedal hits the floor; in the slow-motion shot all sound drops into a deep, stretched, muffled rumble with a slow heartbeat-like thump; at 5.5s a sudden full-volume BLAST of the train rushing past and the crunch of the car landing.
 
 AVOID: two barrier arms, a second barrier, barriers on both sides, V-shaped barriers, barrier arm duplicating, barrier arm splitting, bending or morphing barrier, two posts, extra warning lights, the train hitting the car, collision, crash, derailment, explosions, fire, guns, weapons, the coupe stopping, extra cars, modern cars, modern trains, the car changing colour or shape, convertible, copying the person, room, pose or framing of @image2, character-sheet layout, multiple copies of the Agent, a floating face, a pasted face, looking at the camera, eye contact with the lens, music, dialogue, speaking, daylight, flat even lighting, more than 5 shots, extra cuts, dutch angle, tilted horizon, shaky cam, suit changing colour, readable text, signs, logos, extra fingers, morphing hands, morphing face, flickering texture, oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, different art style, slow dissolve, crossfade, subtitles, watermark, black bars.
+
+
+=== 05i v3 — "PERLINTASAN KERETA" (SIMPLE: 3 shots only, the model gets room to breathe) ===
+@image1 is THE AGENT'S CHARACTER SHEET: copy his face, hair, body proportions and suit exactly from it — use it only for who he is, never copy the sheet layout, never show several copies of him. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 — not its person, face, pose, room, objects or framing — and never paste any part of either image into the video. Build the new scene described below.
+
+6-second cinematic animated spy-film insert, 4:3 aspect ratio, 3 SHOTS, two hard cuts. No dialogue. Chased at night, the Agent races his silver coupe at a railway crossing as the barrier drops and a steam train thunders in — and in slow motion his car flies over the bump of the crossing, inches in front of the locomotive. Dramatic, tense, beautiful cinematography. The Agent never looks at the camera.
+
+STYLE: Match @image2's painting style exactly. Night, very high contrast: flashing red crossing lights, the train's blinding headlamp, white steam, sparks, blue moonlight, deep shadows.
+
+THE AGENT (@image1): charcoal-black suit with huge shoulders, white shirt open at the collar, no tie. THE CAR: one silver 1960s British sports coupe. THE CHASERS: two black 1960s saloon cars, always BEHIND the coupe. THE TRAIN: one huge black steam locomotive. THE CROSSING: ONE single red-and-white striped barrier arm on ONE post with red lights.
+
+SHOT 1 (0–2.2s): The red lights flash, the single barrier arm swings down, and the steam locomotive roars toward the crossing, headlamp blazing, steam pouring. The silver coupe races in toward the crossing at full speed, the black cars' headlights right behind it.
+
+SHOT 2 (2.2–3.4s): Close-up of the Agent's face behind the wheel, washed red by the flashing lights, jaw clenched, eyes locked on the crossing ahead. He floors it.
+
+SHOT 3 (3.4–6s): SLOW MOTION. Wide side view of the crossing: the coupe hits the bump and flies over the rails, all four wheels in the air, under the falling barrier, the locomotive only a few feet away bearing down on it, steam and sparks hanging in the air. Then normal speed: the coupe lands safely beyond the rails and speeds away, and the train thunders through BEHIND it, cutting off the chasers.
+
+AUDIO: No music. Crossing bell, steam whistle, roaring engines; in the slow-motion shot the sound drops to a deep, muffled rumble, then a full-volume blast as the train rushes past.
+
+AVOID: more than 3 shots, the train hitting the car, collision, crash, the black cars in front of the coupe, two barrier arms, barrier duplicating or morphing, floating face, multiple copies of the Agent, looking at the camera, music, dialogue, guns, weapons, daylight, dutch angle, tilted horizon, shaky cam, suit changing colour, car changing colour or shape, text, logos, morphing hands or face, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.

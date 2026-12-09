@@ -79,3 +79,41 @@ Chronology: HQ board -> armoury -> villa door -> vault (06) -> balcony leap (07)
 Logic: the hook shows the middle of the chase (oil slick) -> flashback prep -> back in the chase (plate swap) -> the last obstacle (roadblock) -> the jump -> dawn, mission done.
 - 05g plate swap dropped (face pasted, cars confused). Line 05 second half = 05h "MARKAS DI DALAM TEBING": the cliff splits open, the coupe bursts out, the Baron's cars switch on their headlights -> chase -> 06 roadblock.
 - Backup for line 05 second half = 05i "PERLINTASAN KERETA": a slow-motion near miss in front of a steam locomotive; the train cuts off the chasers -> 06 roadblock (the Baron planned ahead).
+
+
+---
+## v5 — TWO STORY CONCEPTS BUILT ON THE APPROVED FOOTAGE
+
+Approved footage (4): HOOK-A spotlight (the Agent standing calm, hands clasped, flanked by two henchmen under a single lamp), HOOK-B cliff-road chase with the oil slick, 04 HQ board (Baron's photo), 05a armoury (back view, walls of weapons). Waiting: 05b railway crossing.
+Structure for both: the HOOK is a flash-forward; the walkthrough opens "48 HOURS EARLIER" on the board and then catches up with the hook and goes past it.
+
+### CONCEPT 1 — "THE HOSTAGE" (rescue mission)
+The Baron has kidnapped the agency's codebreaker, Dr. Vera Lane (Character 2), who knows how to crack any code (= "the skill"). The Agent lets himself be captured to get inside.
+| Slot | Script line | Status | What happens |
+|---|---|---|---|
+| HOOK-A | 02/03 | approved | He has "been captured": two henchmen walk him to the Baron. He looks calm, almost bored, because this is the plan. |
+| HOOK-B | | approved | Escape: Vera is in the passenger seat, the oil slick spins out the black sedans. |
+| 04 | VO pick one image | approved | "48 HOURS EARLIER": the HQ board shows the Baron's photo, the kidnapper. |
+| 05a | VO write the words | approved | Armoury: he picks his tools. |
+| 05b | (VO cont.) | waiting | Railway crossing: he and Vera lose the chasers in front of the train. |
+| 06 | Char2 "make me look drawn, not rendered" | new | Vera, in the passenger seat, looks at the camera and delivers the line. The roadblock is ahead. |
+| 07 | VO stretch / exaggerate / on twos | new | Cartoon fight at the roadblock: he protects Vera from three henchmen with a spring seat, rubber dodges and bonked heads. |
+| 08 | Char1 closer | new | Dawn, lookout. Vera is safe. The Agent to camera: "And that's what makes it look hand-made." |
+| 09 | Char2 CTA | new | Vera to camera, nodding at him: "Comment ANIMATION and he'll send you the skill…" |
++ Matches the script exactly (Character 2 lines, "HE'll send you"). Stronger stakes.
+- Needs one more consistent character (adapt previs/character2_sheet.txt into Vera).
+
+### CONCEPT 2 — "THE EXECUTION" (take down the Baron)
+The Baron is the target. The Agent lets himself be caught to get face to face with him, takes the Baron's black dossier (= "the skill"), and finishes the Baron in the final showdown.
+| Slot | Script line | Status | What happens |
+|---|---|---|---|
+| HOOK-A | 02/03 | approved | Escorted into the Baron's office by two henchmen, calm: he walked in on purpose. |
+| HOOK-B | | approved | Escape with the dossier, oil slick. |
+| 04 | VO | approved | "48 HOURS EARLIER": the Baron's photo is pinned on the board as the TARGET. |
+| 05a | VO | approved | Armoury: he picks his weapon. |
+| 05b | | waiting | Railway crossing: loses the henchmen. |
+| 06 | "make me look drawn, not rendered" (the Agent, to camera) | new | Roadblock: the Baron himself steps out of the black car. One-liner to camera, red button. |
+| 07 | VO stretch / exaggerate / on twos | new | Cartoon showdown, the Agent vs the Baron: stretched leaps, rubber dodges, one final snap punch. The Baron goes down (cartoon knockout, no gore). |
+| 08+09 | closer + CTA (the Agent) | new | Dawn: the Agent with the Baron's dossier, closer and "I'll send you the skill". |
++ One character, simplest production; the "target" board reads perfectly; a clear villain showdown.
+- The script's Character 2 lines have to be spoken by the Agent ("I'll send you").

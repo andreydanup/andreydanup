@@ -282,3 +282,31 @@ SHOT 3 (3.2–6s) — THE PLATE. Hard cut to a low shot behind the car at bumper
 AUDIO: AMBIENT SOUND ONLY — NO MUSIC. Quiet garage hum, a dripping pipe; at 1.9s the smooth wooden slide of the panel; at 2.6s a crisp metal toggle click; at 3.4s a sharp mechanical whirr and a solid clack as the plate locks in place; at 4.4s an engine roaring to life, deep exhaust rumble, tyres squeaking on concrete, the engine sound echoing away up the ramp.
 
 AVOID: flat side-on profile shot, dead-centre symmetrical framing in shots 1 and 2, blurry plates, scrambled characters on the plates, extra text, logos, brand names, badges, looking at the camera, eye contact with the lens, posing for the camera, music, dialogue, speaking, lip movement, red button, weapons, guns, other people, other cars, the plate morphing instead of spinning, the car changing colour, the car changing shape, convertible, modern car, screens, more than 3 shots, extra cuts, camera shake, dutch angle, tilted horizon, suit changing colour, brown jacket, extra fingers, morphing hands, flickering texture, clean vector art, flat cartoon, 3D render, photoreal, flat even lighting, slow dissolve, crossfade, subtitles, watermark, black bars.
+
+
+=== 05g — "GANTI PLAT SAAT DIKEJAR" (Happy Wan; @image1 = the Agent, @image2 = style lock; candid) ===
+@image1 is THE AGENT — copy his face, hair, body and suit exactly from it. @image2 is the STYLE REFERENCE — copy its hand-painted look, linework, brushwork, texture, palette and lighting exactly.
+
+6-second animated spy-film chase, 4:3 aspect ratio, ONLY 3 SHOTS with two hard cuts. No dialogue, nobody speaks. Loud, fast and alive: at night on a cliff road above the sea, two black sedans hunt the Agent's silver sports coupe and ram his bumper; inside, he calmly flips a secret switch; outside, his number plate spins and changes — and he blasts away into the night. Candid, observational: the Agent never looks at the camera.
+
+STYLE: Match @image2 exactly — same hand-painted matte gouache look, same brushwork, palette and texture. Clean graphic faces, loose painterly backgrounds. Night, VERY HIGH CONTRAST: cold blue moonlight, blinding white-gold headlight beams slicing through dust, red tail-light glow, sparks, deep black shadows.
+
+MOTION: Fast, violent and full of energy — speed lines of painted dust, gravel spraying, sparks flying, headlights flaring, the cars bouncing on their suspension, the camera rushing along with the cars. The Agent himself stays ice-calm and precise. Horizon always level, no dutch angle, no shaky cam. Texture locked to surfaces, no flicker.
+
+THE AGENT (@image1): The suit stays charcoal-black the whole time.
+
+THE CAR: silver 1960s British sports coupe, long bonnet, round headlights, chrome bumpers, red leather seats, walnut dashboard with a hidden sliding wooden panel. THE CHASERS: two black 1960s saloon cars with blazing headlights.
+
+THE PLATES (clear, readable, bold blocky characters): BEFORE a black plate with white characters "BRN 616"; AFTER a bright yellow plate with black characters "AGT 9".
+
+LOCATION: a narrow coastal road carved into a cliff at night, rock wall on one side, a low stone wall and the moonlit sea far below on the other, a full moon.
+
+SHOT 1 (0–2.2s) — LOW TRACKING, THE CHASE. Camera low just above the asphalt at the front-left of the coupe, rushing backwards with it at full speed, horizon level. The silver coupe roars toward camera, headlights blazing, the rock wall whipping past on the left, the moonlit sea on the right. Right on its tail, the two black sedans, their headlights glaring through clouds of dust and flying gravel. At 1.4s the first sedan rams the coupe's rear bumper — CRUNCH — a burst of orange sparks, the coupe jolts and fishtails, then straightens.
+
+SHOT 2 (2.2–3.4s) — INSIDE, CLOSE-UP. Hard cut inside the coupe: a close-up over the walnut dashboard, the Agent's hand in the foreground, his calm face in the upper right of frame, lit by the harsh white glare of the chasing headlights pouring through the rear window and flashing across the cabin. His fingers slide the hidden wooden panel open and flip the middle chrome switch — CLICK. His eyes flick up to the rear-view mirror full of headlights. Not a drop of sweat.
+
+SHOT 3 (3.4–6s) — REAR, THE PLATE. Hard cut to a low shot right behind the coupe at bumper height, tracking with it at full speed; the rear of the coupe fills the lower frame, red tail lights glowing, the black sedan's blinding headlights filling the background through dust and sparks. The black plate "BRN 616" is clearly readable. At 3.8s the plate spins a full turn in its chrome frame with a sharp whirr and snaps to a stop: bright yellow "AGT 9", clearly readable. At 4.6s the coupe's exhausts fire a burst of smoke, it surges forward and pulls away hard, its red tail lights streaking off into the night, leaving the sedans' headlights behind in the dust. Hold to the end.
+
+AUDIO: AMBIENT SOUND ONLY — NO MUSIC. From 0s roaring engines, screaming tyres, wind howling, gravel hitting the cars, the surf crashing far below; a heavy metal CRUNCH and scrape at 1.4s; inside the car at 2.2s the engine roar muffled, the smooth slide of the wooden panel and a crisp CLICK at 2.9s; at 3.8s a sharp mechanical whirr and clack of the plate; at 4.6s a deep exhaust bark and the engine screaming away into the distance.
+
+AVOID: looking at the camera, eye contact with the lens, music, dialogue, speaking, guns, shooting, weapons, crashes off the cliff, explosions, the Agent panicking or sweating, blurry plates, scrambled characters on the plates, extra text, logos, brand names, the plate morphing instead of spinning, the car changing colour or shape, convertible, modern cars, daylight, empty quiet road, static camera, flat even lighting, more than 3 shots, extra cuts, dutch angle, tilted horizon, shaky cam, suit changing colour, brown jacket, extra fingers, morphing hands, morphing face, flickering texture, oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, different art style, slow dissolve, crossfade, subtitles, watermark, black bars.

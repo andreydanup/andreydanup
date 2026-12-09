@@ -733,3 +733,33 @@ SHOT 3 (4.4–8s) — BACK TO BACK, THE LINE. Wide, low angle, camera still, the
 AUDIO: No music. Grunts, a heavy thud of the Agent hitting the panelling, knuckles cracking; a light tap-tap of the cane, a hollow cartoon BONK, a long wooden topple and crash; shoes scuffing as the henchmen circle; the Veteran's line in a deep, gravelly, unhurried British baritone.
 
 AVOID: more than 3 shots, the Baron, more than four henchmen, extra people, the Agent speaking, the Agent looking at the camera, blood, gore, guns, knives, shooting, weapons other than the cane, people changing faces or clothes, faces swapping between characters, the Veteran looking different from @image3, a moustache or beard added to anyone, clothes or hair different from the sheets, multiple copies of anyone, limbs merging, extra limbs, floating face, frozen motion, stiff animation, realistic slow motion, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, text, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.
+
+
+=== 06 v7 — "BACK TO BACK" (8 s; fixes from v6: cloned henchman faces, the Agent's suit changed colour, the line was in a wide shot, flat centred framing) ===
+References: @image1 = the Agent's sheet, @image2 = style image (CHAR_1), @image3 = the Veteran's sheet.
+
+@image1 is THE AGENT'S CHARACTER SHEET and @image3 is THE VETERAN'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of either. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 — not its person, face, pose, room, objects or framing — and never paste any part of any image into the video. Build the new scene described below.
+
+8-second cinematic animated spy-film scene, 4:3 aspect ratio, EXACTLY 3 SHOTS, two hard cuts. Night, inside the enemy mansion. The Agent is pinned against the wall by a huge henchman — until the Veteran makes his entrance, drops the brute with one blow of his cane, and the two agents stand back to back. In a close-up, the Veteran says one cool line to the camera.
+
+STYLE: Match @image2's painting style exactly. A dark wood-panelled hall lit by ONE hanging lamp: a hard warm pool of light, deep black shadows, strong chiaroscuro.
+
+CINEMATOGRAPHY: Classic 1960s spy-thriller framing, never flat: low angles, strong foreground shapes for depth, off-centre rule-of-thirds compositions, deep shadows framing the light. Horizon level, no dutch angle.
+
+ANIMATION: Bold hand-drawn cartoon animation, snappy and exaggerated, with squash and stretch; every move has a clear anticipation, a fast snap and a crisp held pose. Every person keeps his exact face, clothes and count from shot to shot.
+
+ONLY THESE PEOPLE — each with his own clearly different face:
+- THE AGENT, exactly as in @image1: charcoal-black suit, white shirt open at the collar, no tie — his suit stays charcoal-black in every shot.
+- THE VETERAN AGENT, exactly as in @image3 — same face, same hair, same clothes as his sheet, nothing added or changed — holding a black cane with a silver handle.
+- THREE henchmen in dark suits, all different from each other: (1) THE BRUTE — a giant with a square flat-top crew cut, a broken boxer's nose and a gap-toothed grin; (2) a tall, skinny man with slicked-back black hair and a long hooked nose; (3) a short, stocky man with a shaved head and round dark glasses.
+Nobody else.
+
+SHOT 1 (0–2.4s) — CORNERED. Low angle, tight, past the brute's shoulder: in the foreground his huge cocked fist fills the left third of the frame; on the right, the Agent is slammed back against the wood panelling, the brute's other hand gripping his collar, the Agent's jaw clenched, eyes darting for a way out. Behind them, half in shadow, the skinny man and the stocky man close in.
+
+SHOT 2 (2.4–4.6s) — THE ENTRANCE. Medium close-up of the brute from a low angle, the lamp glowing behind his head, his fist still cocked, grinning. A silver cane handle taps him politely on the shoulder. He turns his head — BONK: the cane snaps across his skull, his eyes cross, and he topples stiff as a plank out of the bottom of the frame, revealing the Veteran standing right behind him under the lamp, calm, straightening his cuff.
+
+SHOT 3 (4.6–8s) — BACK TO BACK, THE LINE, CLOSE-UP. Low-angle close-up two-shot, framed from the chest up, off-centre: the Veteran in the foreground on the left third, three-quarter to camera, cane raised across his chest; the Agent's shoulders pressed back to back with his, his face in profile behind the Veteran's shoulder on the right, fists up, watching the shadows. The skinny man and the stocky man are dark blurred silhouettes circling in the background. The Veteran turns his eyes STRAIGHT INTO THE CAMERA with a dry, knowing half-smile and says, unhurried: "Like, make me look drawn, not rendered." Clear lip sync. Hold the pose for a beat after the line.
+
+AUDIO: No music. Grunts, a heavy thud of the Agent hitting the panelling, knuckles cracking; a light tap-tap of the cane, a hollow cartoon BONK, a long wooden topple and crash; shoes scuffing as the henchmen circle; the Veteran's line in a deep, gravelly, unhurried British baritone.
+
+AVOID: more than 3 shots, the Baron, more than three henchmen, extra people, a crowd, henchmen with identical faces, cloned faces, the Agent in a grey or blue suit, the Agent's suit changing colour, the Agent wearing a tie, the Agent speaking, the Agent looking at the camera, a wide shot for the line, symmetrical centred framing, flat eye-level framing, blood, gore, guns, knives, shooting, weapons other than the cane, people changing faces or clothes, faces swapping between characters, the Veteran looking different from @image3, multiple copies of anyone, limbs merging, extra limbs, floating face, frozen motion, stiff animation, realistic slow motion, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, text, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.

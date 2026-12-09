@@ -117,3 +117,19 @@ The Baron is the target. The Agent lets himself be caught to get face to face wi
 | 08+09 | closer + CTA (the Agent) | new | Dawn: the Agent with the Baron's dossier, closer and "I'll send you the skill". |
 + One character, simplest production; the "target" board reads perfectly; a clear villain showdown.
 - The script's Character 2 lines have to be spoken by the Agent ("I'll send you").
+
+
+---
+## v6 — "THE LEGACY" (current; replaces v5 Concept 1 — Vera dropped)
+Twist: a legendary retired agent, THE VETERAN (Character 2, original design, previs/veteran_character_sheet.txt), secretly backs the Agent during the mission against the Baron. At dawn he hands his special weapon to the Agent: the legacy passes on.
+| Slot | Line | Status | What happens |
+|---|---|---|---|
+| HOOK-A | 02/03 | approved | The Agent "captured", walked to the Baron, calm: it's the plan. |
+| HOOK-B | | approved | Escape with the Baron's dossier, oil slick. |
+| 04 | VO | approved | "48 HOURS EARLIER": the Baron's photo on the board, the target. |
+| 05a | VO | approved | Armoury: he picks his tools. |
+| 05b | VO cont. | waiting | Railway crossing: the chasers are stopped by the train. |
+| 06 | Char2 "Like, make me look drawn, not rendered." | new | TWIST: roadblock, the Agent is cornered. From the dark steps the Veteran (tuxedo, cane), takes out a henchman with the cane, looks at the camera and says the line. |
+| 07 | VO stretch / exaggerate / on twos | new | Cartoon fight, the two agents side by side vs the Baron and his men; the Baron goes down (cartoon knockout). |
+| 08 | Char1 "And that's what makes it look hand-made." | new | Dawn at the meeting place: the Veteran hands the Agent a wooden case; inside, his engraved silver signature pistol. The Agent, admiring the hand-engraving, to camera: "And that's what makes it look hand-made." |
+| 09 | Char2 CTA "…he'll send you the skill" | new | The Veteran to camera, nodding at his successor: "Comment ANIMATION and he'll send you the skill that writes all of this for you." |

@@ -1,0 +1,19 @@
+=== CHARACTER 2 — "THE VETERAN" (the retired legend, the Agent's predecessor) — CHARACTER SHEET (image prompt) ===
+Original character: NOT based on any real actor or existing film character.
+Attach: @image1 = THE AGENT'S CHARACTER SHEET. Aspect ratio 3:2 (same as his sheet).
+
+@image1 is the Agent's character sheet. Make a NEW character sheet that copies @image1's EXACT layout, framing, panel sizes, art style, linework, flat painterly shading, colour treatment and dark mauve-grey background — panel for panel — but draw a different character: the older man described below. Do NOT draw the man from @image1. Only ONE character, the same man in every panel, identical face, hair, moustache and clothes.
+
+LAYOUT (exactly like @image1):
+- LEFT THIRD: one large portrait of him from the chest up, filling the panel, looking at the viewer with a calm, knowing half-smile.
+- CENTRE: one full-body standing front view, one hand in his trouser pocket, the other holding a black walking cane, a relaxed, commanding pose, from head to shoes with a small shadow under his feet.
+- RIGHT: a 2x2 grid of four head-and-shoulders close-ups on slightly lighter grey panels: top left, front view, dry half-smile; top right, side profile facing right; bottom left, three-quarter view looking up, proud; bottom right, three-quarter view, mouth open, speaking.
+No text, no labels, no letters, no logos.
+
+THE CHARACTER — THE VETERAN: a legendary retired spy in his early sixties, tall, lean and broad-chested, with the same exaggerated graphic proportions as the Agent (huge shoulders, small head, long legs). Thick silver-white hair combed straight back, darker grey at the temples. A long, weathered, deeply lined face with a hawk-like hooked nose, a strong square chin, a neat silver pencil moustache, heavy silver brows, narrow dark eyes with crow's feet, and a thin old scar running down through his left eyebrow. He wears a midnight-blue 1960s dinner jacket with a black satin shawl collar, a white dress shirt, a black bow tie, a white pocket square and a red carnation in his lapel; black trousers, black patent shoes; a gold signet ring on his right little finger; a black walking cane with a silver handle.
+
+AVOID: resemblance to any real actor, a famous film spy, blond hair, short cropped hair, blue eyes, a young man, the man from @image1, a different layout, extra panels, detail drawings, different faces between panels, brown hair, beard, glasses, modern clothes, guns, weapons, text, labels, letters, numbers, logos, watermark, 3D render, photoreal, oil painting, impasto, anime style, extra fingers, deformed hands, cropped feet in the full-body view.
+
+
+=== THE VETERAN — LOCK TEXT (paste into every video prompt where he appears) ===
+THE VETERAN (Character 2, @image3 = his character sheet): a legendary retired spy in his early sixties, tall and broad-chested; thick silver-white hair combed straight back; a long weathered face, hooked nose, neat silver pencil moustache, narrow dark eyes, a thin scar through his left eyebrow; a midnight-blue dinner jacket with a black satin shawl collar, black bow tie, white pocket square, red carnation in the lapel; black walking cane with a silver handle. His hair stays silver-white and his jacket stays midnight-blue the whole time. Voice (when he speaks): deep, gravelly, unhurried British baritone, dry and amused.

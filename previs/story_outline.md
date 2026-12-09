@@ -133,3 +133,24 @@ Twist: a legendary retired agent, THE VETERAN (Character 2, original design, pre
 | 07 | VO stretch / exaggerate / on twos | new | Cartoon fight, the two agents side by side vs the Baron and his men; the Baron goes down (cartoon knockout). |
 | 08 | Char1 "And that's what makes it look hand-made." | new | Dawn at the meeting place: the Veteran hands the Agent a wooden case; inside, his engraved silver signature pistol. The Agent, admiring the hand-engraving, to camera: "And that's what makes it look hand-made." |
 | 09 | Char2 CTA "…he'll send you the skill" | new | The Veteran to camera, nodding at his successor: "Comment ANIMATION and he'll send you the skill that writes all of this for you." |
+
+
+---
+## v7 — "THE LEGACY: THE SACRIFICE" (current)
+Twist 1: the legendary Veteran secretly backs the Agent inside the Baron's mansion.
+Twist 2: the Veteran stays behind with the Baron and "dies" in the explosion of the mansion; the Baron dies with it.
+Twist 3: at dawn he walks back in, alive and singed, and hands the Agent his special weapon. The legacy passes on.
+Chronology: board -> armoury -> railway (on the way IN; the Baron's men already know he's coming) -> mansion, captured (= HOOK-A) -> the Veteran appears -> fight -> explosion -> escape chase (= HOOK-B) -> dawn.
+The hook is the flash-forward (captured + chase); the walkthrough opens "48 HOURS EARLIER".
+
+| Slot | Line | Status | What happens |
+|---|---|---|---|
+| HOOK-A | 02/03 | approved | Captured inside the Baron's mansion, calm. |
+| HOOK-B | | approved | Escaping after the explosion, oil slick. |
+| 04 | VO | approved | "48 HOURS EARLIER": the Baron's photo, the target. |
+| 05a | VO | approved | Armoury. |
+| 05b | VO cont. | waiting | Railway crossing on the way to the mansion: he shakes off the Baron's men. |
+| 06 | Char2 "Like, make me look drawn, not rendered." | new | The Baron's study. The Agent is held by two henchmen before the Baron. The lights go out; when they come back the Veteran (tuxedo, cane) stands in the middle, the henchmen are on the floor. He looks at the camera: the line. |
+| 07 | VO stretch / exaggerate / on twos | new | Cartoon fight, the two agents vs the Baron and his men. The Baron grabs a detonator; the Veteran kicks the Agent out of the window — "Go!" — and stays. The Agent's stretched cartoon leap into the night as the mansion EXPLODES behind him (fireball fills the frame). |
+| 08 | Char1 "And that's what makes it look hand-made." | new | Dawn, cliff lookout over the smoking ruins. The Agent alone, holding the Veteran's burnt red carnation. Tap of a cane: he turns — the Veteran, alive, soot on his jacket, smiling. He hands over a wooden case: the engraved silver pistol. The Agent, admiring the engraving, to camera: the closer. |
+| 09 | Char2 CTA | new | The Veteran to camera, nodding at his successor: "Comment ANIMATION and he'll send you the skill that writes all of this for you." (Optional 1 s insert: flashback of him diving through a trapdoor as the fireball hits.) |

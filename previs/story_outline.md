@@ -154,3 +154,20 @@ The hook is the flash-forward (captured + chase); the walkthrough opens "48 HOUR
 | 07 | VO stretch / exaggerate / on twos | new | Cartoon fight, the two agents vs the Baron and his men. The Baron grabs a detonator; the Veteran kicks the Agent out of the window — "Go!" — and stays. The Agent's stretched cartoon leap into the night as the mansion EXPLODES behind him (fireball fills the frame). |
 | 08 | Char1 "And that's what makes it look hand-made." | new | Dawn, cliff lookout over the smoking ruins. The Agent alone, holding the Veteran's burnt red carnation. Tap of a cane: he turns — the Veteran, alive, soot on his jacket, smiling. He hands over a wooden case: the engraved silver pistol. The Agent, admiring the engraving, to camera: the closer. |
 | 09 | Char2 CTA | new | The Veteran to camera, nodding at his successor: "Comment ANIMATION and he'll send you the skill that writes all of this for you." (Optional 1 s insert: flashback of him diving through a trapdoor as the fireball hits.) |
+
+
+---
+## v8 — FINAL ORDER (current; 06 = back to back, the Baron saved for 07)
+Chronology: board -> armoury -> railway (on the way in) -> lets himself be captured, walked into the mansion (HOOK-A) -> breaks loose, cornered by henchmen -> the Veteran arrives, back to back (06) -> fight, the Baron, detonator, the Veteran's "sacrifice", explosion (07) -> escape chase (HOOK-B) -> dawn reveal (08) -> CTA (09).
+
+| # | Slot | Line / speaker | Status | What happens |
+|---|---|---|---|---|
+| 1 | HOOK-A | 02/03 the Agent | approved | Walked into the Baron's mansion by two henchmen, calm: captured on purpose. |
+| 2 | HOOK-B | the Agent | approved | Night cliff-road chase, oil slick spins out the black sedans. |
+| 3 | 04 | VO | approved | "48 HOURS EARLIER": the Baron's photo on the board, the target. |
+| 4 | 05a | VO | approved | Armoury: picks his tools. |
+| 5 | 05b | VO cont. | waiting | Railway crossing on the way in, the Baron's men stopped by the train. |
+| 6 | 06 | Char2 the Veteran, to camera | waiting | Inside the mansion: cornered by the brute, the Veteran's cane BONK, back to back, "Like, make me look drawn, not rendered." |
+| 7 | 07 | VO | to do | Cartoon fight, the two agents vs the henchmen; the Baron appears with a detonator; the Veteran kicks the Agent out of the window and stays; the mansion EXPLODES; the Agent's stretched leap into the night. |
+| 8 | 08 | Char1 the Agent, to camera | to do | Dawn, cliff over the smoking ruins, the burnt red carnation in his hand; a cane taps: the Veteran is alive; he hands over the engraved silver pistol; "And that's what makes it look hand-made." |
+| 9 | 09 | Char2 the Veteran, to camera | to do | "Comment ANIMATION and he'll send you the skill that writes all of this for you." (optional 1 s flashback: the trapdoor escape) |

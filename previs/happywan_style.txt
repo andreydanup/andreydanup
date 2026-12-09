@@ -29,3 +29,9 @@ The long STYLE block above is no longer used. Every Happy Wan prompt now uses on
 STYLE: Match the attached reference image exactly — same hand-painted matte gouache look, same character design, same brushwork, same palette and lighting. Clean graphic faces, loose painterly backgrounds.
 
 Keep in AVOID: oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, different art style.
+
+------------------------------------------------------------
+FINAL DECISION: ONE attached image only = previs/style_refs/CHAR_1_agent_medium.png (@image1)
+It locks the character AND the style/texture at once. Every prompt starts with:
+------------------------------------------------------------
+@image1 is the reference for BOTH the Agent and the art style: copy his face, hair, body and suit exactly, and copy its hand-painted look, linework, brushwork, texture, palette and lighting exactly. Use it for character and style ONLY — do not copy its room, its pose or its framing, and never paste his face as a floating image; build the new scene described below.

@@ -25,3 +25,19 @@ DR. VERA (Character 2, @image3 = her character sheet): a slim woman in her early
 
 Video header when both characters are in the shot:
 @image1 is THE AGENT'S CHARACTER SHEET and @image3 is DR. VERA'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of either. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 and never paste any part of any image into the video. Build the new scene described below.
+
+
+=== DR. VERA — SHEET v3 (EXACT SAME LAYOUT AS THE AGENT'S SHEET) — use this one ===
+Attach: @image1 = THE AGENT'S CHARACTER SHEET. Aspect ratio 3:2 (same as his sheet).
+
+@image1 is the Agent's character sheet. Make a NEW character sheet that copies @image1's EXACT layout, framing, panel sizes, art style, linework, flat painterly shading, colour treatment and dark mauve-grey background — panel for panel — but draw a different character: the woman described below. Do NOT draw the man from @image1. Only ONE character, the same woman in every panel, identical face, hair, glasses, coat and colours.
+
+LAYOUT (exactly like @image1):
+- LEFT THIRD: one large portrait of her from the chest up, filling the panel, head slightly tilted, looking at the viewer with a sly, knowing half-smile.
+- CENTRE: one full-body standing front view, feet planted, hands in her coat pockets, a confident pose, from head to boots with a small shadow under her feet.
+- RIGHT: a 2x2 grid of four head-and-shoulders close-ups on slightly lighter grey panels: top left, front view with a dry half-smile; top right, side profile facing right; bottom left, three-quarter view looking up, proud; bottom right, three-quarter view, mouth open, speaking sharply.
+No text, no labels, no letters, no logos.
+
+THE CHARACTER — DR. VERA LANE: a brilliant codebreaker in her early thirties, slim and upright, sharp-witted and brave. Glossy jet-black hair in a sleek chin-length 1960s bob with a blunt straight fringe just above her brows. Oval face, high cheekbones, small straight nose, sharp chin. Large dark-brown eyes behind thin black cat-eye glasses, dark brows. Coral-red lipstick. A short crimson-red double-breasted 1960s wool coat with big black buttons, a wide collar and a belt at the waist, over a black turtleneck; black tights and flat black ankle boots; a slim steel wristwatch on her left wrist.
+
+AVOID: more than one character, the man from @image1, a different layout, extra panels, detail drawings, different faces between panels, blonde hair, long hair, updo, no glasses, sunglasses, evening gown, lab coat, a blue or green coat, modern clothes, guns, weapons, text, labels, letters, numbers, logos, watermark, 3D render, photoreal, oil painting, impasto, anime style, extra fingers, deformed hands, cropped feet in the full-body view.

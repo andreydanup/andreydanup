@@ -913,3 +913,96 @@ SHOT 3 (4–6s) — THE TARGET. Top-down close-up of the blueprint, camera still
 AUDIO: No music. A quiet room, the soft buzz of the lamp, the crisp rustle and slap of the blueprint, the fast scratch of the pencil, one sharp tap at the end.
 
 AVOID: more than 3 shots, dialogue, the Agent looking at the camera, other people, a woman, a bar, a casino, drinks, cigarettes, clutter, many props, papers everywhere, busy background, bokeh lights, many light sources, dirty texture, grime, smudges, stains, muddy colours, heavy grain, noise, messy linework, the blueprint changing layout, text other than "BARON", misspelled text, printed words on the blueprint, the Agent's suit changing colour, the Agent wearing a tie, the Agent looking different from @image1, multiple copies of the Agent, floating face, a sheet pasted into the frame, guns, frozen motion, stiff animation, morphing hands or face, extra fingers, music, daylight, dutch angle, tilted horizon, shaky cam, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.
+
+
+=== 07A v5 — "THE BRAWL" (8 s; fixes: faces instead of silhouettes, livelier animation, the Veteran bare-fisted with an epic slow-motion moment) ===
+References: @image1 = the Agent's sheet, @image2 = style image (CHAR_1), @image3 = the Veteran's sheet, @image4 = the Baron's sheet.
+
+@image1 is THE AGENT'S CHARACTER SHEET, @image3 is THE VETERAN'S CHARACTER SHEET and @image4 is THE BARON'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of anyone. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 — not its person, face, pose, room, objects or framing — and never paste any part of any image into the video. Build the new scene described below.
+
+8-second cinematic animated spy-film scene, 4:3 aspect ratio, EXACTLY 3 SHOTS, two hard cuts. No dialogue. Night, the Baron's mansion. The Veteran tosses his cane away, and the two agents tear through the Baron's men with their bare fists. One epic slow-motion moment for the Veteran. Then they kick open the doors of the Baron's study. Candid: nobody looks at the camera.
+
+STYLE: Match @image2's painting style exactly. A grand dark wood-panelled hall, warm wall lamps, polished floor, deep shadows. Clean, uncluttered frames.
+
+CINEMATOGRAPHY: Classic 1960s action-film framing: low angles, strong foreground shapes, off-centre compositions, ONE smooth, motivated camera move per shot as described. Horizon level, no dutch angle.
+
+ANIMATION — THE MOST IMPORTANT PART: FAST, punchy, hand-drawn cartoon action, NOT realistic and NOT posed. Animated on twos (12 drawings per second) so every move SNAPS: a quick anticipation, a lightning-fast strike with smear frames and speed lines, a big visible impact (a one-frame white impact flash, bodies squashing on the hit), then a crisp held pose. Huge squash and stretch, wide arcs, rubbery exaggerated poses. Nobody ever stands still waiting — every second is full of motion. Every person keeps his exact face, clothes and count from shot to shot.
+
+ONLY THESE PEOPLE — each with his own clearly different face, all faces fully visible and lit:
+- THE AGENT, exactly as in @image1: charcoal-black suit, white shirt open at the collar, no tie — his suit stays charcoal-black in every shot.
+- THE VETERAN AGENT, exactly as in @image3 — same face, same hair, same clothes as his sheet, nothing added or changed — fighting with his BARE FISTS, no cane, no weapon.
+- FOUR henchmen in dark suits, all different: (1) tall and skinny, slicked-back black hair, long hooked nose; (2) short and stocky, shaved head, round dark glasses; (3) a big ginger man with thick sideburns and a broken nose; (4) a blond crew-cut man with a square jaw.
+Nobody else.
+
+SHOT 1 (0–2.5s) — THE BRAWL. Wide, low, the camera tracking smoothly sideways along the hall. The Veteran flicks his cane away over his shoulder and raises his fists. The four henchmen charge. The Agent ducks a punch from the skinny man and snaps a long, stretched uppercut that launches him off his feet; spins and kicks the stocky man, who folds and skids away across the polished floor.
+
+SHOT 2 (2.5–5.8s) — THE VETERAN, SLOW MOTION. Medium-wide, the camera slowly orbiting half-way around the Veteran. The ginger man and the blond man attack him from both sides at once — the action drops into SLOW MOTION that never stops moving: the ginger man's huge fist slides past the Veteran's face by an inch as he leans back, his hair and jacket whipping; he catches the blond man's punching arm and hauls him over his shoulder in a big, stretched arc. At 5s the speed SNAPS back to normal: the blond man slams into the ginger man and both crash to the floor in a heap. The Veteran straightens his cuffs.
+
+SHOT 3 (5.8–8s) — THE DOORS. Camera behind the two agents, quick push-in. Side by side they kick open tall double doors — the doors bang wide open on the Baron's dark study: at the far end, behind a heavy desk in a pool of lamp light, the Baron rises slowly from his chair, cracking his knuckles, a small black detonator with a red button lying on the desk in front of him.
+
+AUDIO: No music. Fast whooshes, punchy cartoon THWACKS and impact cracks, grunts, bodies thudding and skidding; in the slow motion: a deep stretched whoosh, a slow heartbeat thump, then a snap back to a loud crash; the doors BANG open; the Baron's knuckles cracking.
+
+AVOID: more than 3 shots, dialogue, anyone looking at the camera, silhouetted henchmen, hidden faces, henchmen with identical faces, more than four henchmen, a crowd, still slow-motion frames, the Agent's suit changing colour, the Agent wearing a tie, the Veteran holding a cane or any weapon, the Veteran looking different from @image3, the Baron looking different from @image4, people changing faces or clothes, faces swapping between characters, multiple copies of anyone, blood, gore, guns, knives, shooting, realistic human motion, slow posed fighting, characters standing still, frozen motion, stiff animation, limbs merging, extra limbs, floating face, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, handheld camera, whip pans, text, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.
+
+
+=== 07B v5 — "THE BARON" (8 s; a real fight: the Baron dodges both, lands a punch on the Agent, then the Veteran knocks him down; the detonator ends under the desk) ===
+References: @image1 = the Agent's sheet, @image2 = style image (CHAR_1), @image3 = the Veteran's sheet, @image4 = the Baron's sheet.
+
+@image1 is THE AGENT'S CHARACTER SHEET, @image3 is THE VETERAN'S CHARACTER SHEET and @image4 is THE BARON'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of anyone. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 — not its person, face, pose, room, objects or framing — and never paste any part of any image into the video. Build the new scene described below.
+
+8-second cinematic animated spy-film scene, 4:3 aspect ratio, EXACTLY 4 SHOTS, three hard cuts. No dialogue. Night, the Baron's dark study, right after the doors burst open. The Baron fights back: he is huge but shockingly quick — he dodges, hits the Agent hard, and mocks the Veteran — until the Veteran lands one big punch. The Baron crashes over his desk, and the detonator falls under it and clicks. Candid: nobody looks at the camera.
+
+STYLE: Match @image2's painting style exactly. A dark wood-panelled study, one desk lamp, deep black shadows. Clean, uncluttered frames.
+
+CINEMATOGRAPHY: Classic 1960s action-film framing: low angles, strong foreground shapes, off-centre compositions, ONE smooth, motivated camera move per shot as described. Horizon level, no dutch angle.
+
+ANIMATION — THE MOST IMPORTANT PART: FAST, punchy, hand-drawn cartoon action, NOT realistic and NOT posed. Animated on twos (12 drawings per second) so every move SNAPS: a quick anticipation, a lightning-fast strike with smear frames and speed lines, a big visible impact (a one-frame white impact flash, bodies squashing on the hit), then a crisp held pose. Huge squash and stretch, wide arcs, rubbery exaggerated poses. Nobody ever stands still waiting — every second is full of motion. Every person keeps his exact face, clothes and count from shot to shot.
+
+ONLY THESE PEOPLE:
+- THE AGENT, exactly as in @image1: charcoal-black suit, white shirt open at the collar, no tie — his suit stays charcoal-black in every shot.
+- THE VETERAN AGENT, exactly as in @image3 — same face, same hair, same clothes as his sheet, nothing added or changed — fighting with his BARE FISTS, no cane, no weapon.
+- THE BARON, exactly as in @image4: huge, bald, scarred, brown overcoat over a pinstripe suit, red tie. A small black detonator with a red button lies on his desk.
+Nobody else.
+
+SHOT 1 (0–2.2s) — THE BARON HITS BACK. Medium-wide, low angle, slow push-in. The Agent charges and throws a fast punch — the huge Baron sways aside like rubber, impossibly quick, and answers with a giant, stretched haymaker to the Agent's jaw. The Agent flies backwards over an armchair and tumbles out of frame.
+
+SHOT 2 (2.2–4.2s) — THE DODGES. Medium two-shot, the camera slowly circling. The Veteran steps in, fists up: a left — the Baron leans back and it misses; a right — the Baron ducks under it with a mocking grin, his scar twisting. The Baron throws his own punch — the Veteran slips it.
+
+SHOT 3 (4.2–6.3s) — THE KNOCKDOWN. Low-angle close-up, camera still. The Veteran fakes left and lands one huge uppercut — a white impact flash, the Baron's whole face squashes, his eyes spin, and he topples backwards over his desk, his arm sweeping the detonator off the desktop.
+
+SHOT 4 (6.3–8s) — THE CLICK. Extreme close-up, very low on the floor under the desk, camera still. The detonator bounces into the dark and lands on its red button — CLICK — a little red light starts blinking, beeping faster and faster. Hold.
+
+AUDIO: No music. Fast whooshes, the Baron's mocking chuckle, a huge cartoon THWACK on the Agent's jaw, the armchair toppling; two whiffing misses; a giant uppercut CRACK, the crash of the Baron over the desk; the detonator clattering, a tiny CLICK, a beep getting faster.
+
+AVOID: more than 4 shots, dialogue, anyone looking at the camera, henchmen, extra people, the Baron standing still, the Agent's suit changing colour, the Agent wearing a tie, the Veteran holding a cane or any weapon, the Veteran looking different from @image3, the Baron looking different from @image4, people changing faces or clothes, faces swapping between characters, multiple copies of anyone, blood, gore, guns, knives, shooting, realistic human motion, slow posed fighting, characters standing still, frozen motion, stiff animation, limbs merging, extra limbs, floating face, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, handheld camera, whip pans, text, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.
+
+
+=== 07C v5 — "THE ESCAPE" (8 s; new ending: the Baron grabs the Veteran's ankle, the Veteran orders the Agent to go, slow-motion dive out as the study explodes; the Veteran is last seen swallowed by fire, never seen dying — sets up the twist in 08) ===
+References: @image1 = the Agent's sheet, @image2 = style image (CHAR_1), @image3 = the Veteran's sheet, @image4 = the Baron's sheet.
+
+@image1 is THE AGENT'S CHARACTER SHEET, @image3 is THE VETERAN'S CHARACTER SHEET and @image4 is THE BARON'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of anyone. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 — not its person, face, pose, room, objects or framing — and never paste any part of any image into the video. Build the new scene described below.
+
+8-second cinematic animated spy-film scene, 4:3 aspect ratio, EXACTLY 3 SHOTS, two hard cuts. No dialogue. Night, the Baron's study, the detonator beeping under the desk. Both agents run for the doors — but the dazed Baron grabs the Veteran's ankle and drags him down. The Agent turns back; the Veteran waves him away: go. The Agent dives out of the doors in SLOW MOTION as the study explodes behind him, swallowing the Veteran in fire. Candid: nobody looks at the camera.
+
+STYLE: Match @image2's painting style exactly. The dark study, a blinking red light under the desk; then a huge orange-and-yellow cartoon fireball. Clean, uncluttered frames.
+
+CINEMATOGRAPHY: Classic 1960s action-film framing: low angles, strong foreground shapes, off-centre compositions, ONE smooth, motivated camera move per shot as described. Horizon level, no dutch angle.
+
+ANIMATION — THE MOST IMPORTANT PART: FAST, punchy, hand-drawn cartoon action, NOT realistic and NOT posed. Animated on twos (12 drawings per second) so every move SNAPS: a quick anticipation, a lightning-fast strike with smear frames and speed lines, a big visible impact (a one-frame white impact flash, bodies squashing on the hit), then a crisp held pose. Huge squash and stretch, wide arcs, rubbery exaggerated poses. Nobody ever stands still waiting — every second is full of motion. Every person keeps his exact face, clothes and count from shot to shot.
+In SHOT 3 the slow motion is still alive and full of movement — fire rolling and billowing, sparks and splinters spinning, coat tails and hair whipping — never frozen.
+
+ONLY THESE PEOPLE:
+- THE AGENT, exactly as in @image1: charcoal-black suit, white shirt open at the collar, no tie — his suit stays charcoal-black in every shot.
+- THE VETERAN AGENT, exactly as in @image3 — same face, same hair, same clothes as his sheet, nothing added or changed — fighting with his BARE FISTS, no cane, no weapon.
+- THE BARON, exactly as in @image4, dazed on the floor.
+Nobody else.
+
+SHOT 1 (0–2.2s) — THE GRAB. Wide, low angle, camera still. The two agents sprint for the open double doors. Behind the desk, the dazed Baron lunges along the floor and grabs the Veteran's ankle — the Veteran slams face-first to the floor.
+
+SHOT 2 (2.2–4s) — GO. Low-angle close two-shot at the doorway, slow push-in. The Agent spins back, reaching out his hand toward the Veteran. On the floor, the Baron clinging to his leg, the Veteran looks up at him, jaw set, and with one sharp sweep of his hand waves him away: go. A beat — the Agent's face torn — then he turns and runs.
+
+SHOT 3 (4–8s) — THE EXPLOSION, SLOW MOTION. Camera low in the hallway outside, facing the open doors, slowly pulling back. In SLOW MOTION the Agent dives through the doorway toward the camera, stretched long, his jacket flaring. Behind him, through the doors, the Veteran is rising to one knee — and a gigantic orange fireball blooms inside the study and swallows the room and the Veteran. The fire rolls out through the doorway after the Agent. At 7s the speed SNAPS back to normal: BOOM — the flames blast down the hallway over him as he hits the floor in a deep squash and rolls. Hold on the fire.
+
+AUDIO: No music. The beeping getting faster, running footsteps, a heavy thud as the Veteran hits the floor, a grunt; one silent beat; the beeping becomes a single long tone — then a slow, stretched, muffled roar with a deep heartbeat thump in the slow motion — then the full-volume BOOM, debris raining down.
+
+AVOID: more than 3 shots, dialogue, anyone looking at the camera, henchmen, extra people, a window, the Veteran escaping on screen, the Veteran being thrown or thrown out, the Veteran's death shown in detail, burning bodies, still slow-motion frames, the Agent's suit changing colour, the Agent wearing a tie, the Veteran holding a cane or any weapon, the Veteran looking different from @image3, the Baron looking different from @image4, people changing faces or clothes, faces swapping between characters, multiple copies of anyone, blood, gore, guns, knives, shooting, realistic human motion, slow posed fighting, characters standing still, frozen motion, stiff animation, limbs merging, extra limbs, floating face, morphing hands or face, music, daylight, dutch angle, tilted horizon, shaky cam, handheld camera, whip pans, text, logos, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.

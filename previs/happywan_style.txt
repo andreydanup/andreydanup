@@ -35,3 +35,9 @@ FINAL DECISION: ONE attached image only = previs/style_refs/CHAR_1_agent_medium.
 It locks the character AND the style/texture at once. Every prompt starts with:
 ------------------------------------------------------------
 @image1 is the reference for BOTH the Agent and the art style: copy his face, hair, body and suit exactly, and copy its hand-painted look, linework, brushwork, texture, palette and lighting exactly. Use it for character and style ONLY — do not copy its room, its pose or its framing, and never paste his face as a floating image; build the new scene described below.
+
+------------------------------------------------------------
+CORRECTION (user): the attached image (CHAR_1_agent_medium.png = @image1) is for STYLE LOCK ONLY.
+The Agent is described in TEXT (THE AGENT block). Every prompt starts with:
+------------------------------------------------------------
+@image1 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from it — not its person, face, pose, room, objects or framing — and never paste any part of it into the video. Build the new scene described below in that style.

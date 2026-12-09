@@ -78,3 +78,4 @@ Chronology: HQ board -> armoury -> villa door -> vault (06) -> balcony leap (07)
 | 7 | 08 + 09 | Dawn lookout, the Agent says the closer + CTA holding the red-sealed dossier | prompt ready (10s, one shot) |
 Logic: the hook shows the middle of the chase (oil slick) -> flashback prep -> back in the chase (plate swap) -> the last obstacle (roadblock) -> the jump -> dawn, mission done.
 - 05g plate swap dropped (face pasted, cars confused). Line 05 second half = 05h "MARKAS DI DALAM TEBING": the cliff splits open, the coupe bursts out, the Baron's cars switch on their headlights -> chase -> 06 roadblock.
+- Backup for line 05 second half = 05i "PERLINTASAN KERETA": a slow-motion near miss in front of a steam locomotive; the train cuts off the chasers -> 06 roadblock (the Baron planned ahead).

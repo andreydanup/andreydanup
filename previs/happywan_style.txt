@@ -41,3 +41,10 @@ CORRECTION (user): the attached image (CHAR_1_agent_medium.png = @image1) is for
 The Agent is described in TEXT (THE AGENT block). Every prompt starts with:
 ------------------------------------------------------------
 @image1 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from it — not its person, face, pose, room, objects or framing — and never paste any part of it into the video. Build the new scene described below in that style.
+
+------------------------------------------------------------
+UPDATE (user's setup in Happy Wan References): TWO images.
+@image1 = the Agent's character sheet (character lock). @image2 = CHAR_1_agent_medium.png (STYLE lock only).
+Standard header:
+------------------------------------------------------------
+@image1 is THE AGENT'S CHARACTER SHEET: copy his face, hair, body proportions and suit exactly from it — use it only for who he is, never copy the sheet layout, never show several copies of him. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 — not its person, face, pose, room, objects or framing — and never paste any part of either image into the video. Build the new scene described below.

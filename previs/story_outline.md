@@ -65,3 +65,15 @@ Chronology: HQ board -> armoury -> villa door -> vault (06) -> balcony leap (07)
 - 05d dropped (not dramatic enough). Line 05 second half = 05e "KORIDOR LASER": the gadget's powder reveals the red beams, he slips through in slow motion, then one touch kills every beam -> the door to the Baron's study -> 06.
 - 05e dropped. Line 05 second half = 05f "GANTI PLAT": in the HQ garage, a secret dashboard switch spins the number plate, then he drives off to the villa. Flow: board -> armoury -> plate swap/depart -> 06 villa vault.
 - 05f plate swap: REDO by Tim — flipping the plate in the garage has no point; it makes more sense DURING the chase. Waiting for the user's full revision notes before rewriting.
+
+## FINAL FLOW (v4) — The Baron Job
+| Edit order | Line | Clip | Status |
+|---|---|---|---|
+| 1 | HOOK 02/03 | Cliff-road chase, oil slick, the Agent to camera | done (Seedance; restyle with Happy Wan video_edit) |
+| 2 | 04 | Flashback: HQ board, Baron crossed out | approved |
+| 3 | 05 (1st half) | Armoury, picks the pistol | approved |
+| 4 | 05 (2nd half) | 05g plate swap while being rammed | prompt ready |
+| 5 | 06 | Baron's roadblock ahead, he floors it | prompt ready |
+| 6 | 07 | Cartoon squash-and-stretch jump over the roadblock across the moon | prompt ready |
+| 7 | 08 + 09 | Dawn lookout, the Agent says the closer + CTA holding the red-sealed dossier | prompt ready (10s, one shot) |
+Logic: the hook shows the middle of the chase (oil slick) -> flashback prep -> back in the chase (plate swap) -> the last obstacle (roadblock) -> the jump -> dawn, mission done.

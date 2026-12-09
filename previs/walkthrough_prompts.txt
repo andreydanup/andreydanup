@@ -310,3 +310,65 @@ SHOT 3 (3.4–6s) — REAR, THE PLATE. Hard cut to a low shot right behind the c
 AUDIO: AMBIENT SOUND ONLY — NO MUSIC. From 0s roaring engines, screaming tyres, wind howling, gravel hitting the cars, the surf crashing far below; a heavy metal CRUNCH and scrape at 1.4s; inside the car at 2.2s the engine roar muffled, the smooth slide of the wooden panel and a crisp CLICK at 2.9s; at 3.8s a sharp mechanical whirr and clack of the plate; at 4.6s a deep exhaust bark and the engine screaming away into the distance.
 
 AVOID: looking at the camera, eye contact with the lens, music, dialogue, speaking, guns, shooting, weapons, crashes off the cliff, explosions, the Agent panicking or sweating, blurry plates, scrambled characters on the plates, extra text, logos, brand names, the plate morphing instead of spinning, the car changing colour or shape, convertible, modern cars, daylight, empty quiet road, static camera, flat even lighting, more than 3 shots, extra cuts, dutch angle, tilted horizon, shaky cam, suit changing colour, brown jacket, extra fingers, morphing hands, morphing face, flickering texture, oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, different art style, slow dissolve, crossfade, subtitles, watermark, black bars.
+
+
+################ THE BARON JOB — REMAINING SCENES (Happy Wan) ################
+Every prompt: @image1 = the Agent, @image2 = style lock, @image3 = the silver car (frame from the hook).
+The MacGuffin in every car shot: a black leather dossier sealed with red wax on the passenger seat.
+
+=== 06 — "ROADBLOK" (line 06, candid) ===
+@image1 is THE AGENT — copy his face, hair, body and suit exactly. @image2 is the STYLE REFERENCE — copy its hand-painted look, linework, brushwork, texture, palette and lighting exactly. @image3 is THE CAR — copy its exact shape and colour.
+
+6-second animated spy-film insert, 4:3 aspect ratio, ONLY 2 SHOTS with one hard cut. No dialogue, nobody speaks. Tense: speeding round a cliff bend, the Agent finds the Baron's roadblock waiting for him — cars across the road, men in the headlights. He does not brake. He shifts down and floors it. Candid, observational: the Agent never looks at the camera.
+
+STYLE: Match @image2 exactly. Clean graphic faces, loose painterly backgrounds. Night, VERY HIGH CONTRAST: blinding white headlight glare, a swinging red lantern, cold blue moonlight, deep black shadows.
+
+MOTION: Fast and alive — the car rocking at speed, headlight glare flaring, dust in the beams, the lantern swinging. The Agent stays ice-calm and precise. Horizon level, no dutch angle, no shaky cam. Texture locked, no flicker.
+
+SHOT 1 (0–3s) — OVER HIS SHOULDER, THE ROADBLOCK. Camera in the back seat behind the Agent's right shoulder, looking through the windscreen, horizon level; his head and huge shoulder dark in the left foreground. The coupe swings round the cliff bend — and dead ahead, two black saloon cars are parked across the road, their headlights blazing straight at him, a row of wooden barriers in front, three huge henchmen in black suits standing in the glare, one swinging a red lantern. The white glare floods the cabin and the windscreen.
+
+SHOT 2 (3–6s) — CLOSE, HIS DECISION. Hard cut to a close shot from the passenger side, the Agent in three-quarter profile from the chest up, his face lit hard white by the roadblock's headlights, the black leather dossier with its red wax seal on the passenger seat in the foreground. His eyes narrow on the road. At 3.6s his hand drops to the gear lever and shifts down hard — clunk. At 4.3s the engine screams, the car surges, the dossier slides on the seat. A faint, cold smirk, eyes locked ahead. Hold.
+
+AUDIO: AMBIENT SOUND ONLY — NO MUSIC. Engine roar and tyres on the bend, wind; at 1s the distant shouts of the henchmen (no clear words) and the creak of the lantern; at 3.6s a hard gear clunk; at 4.3s the engine screaming up to full power.
+
+AVOID: looking at the camera, eye contact with the lens, braking, stopping, the car slowing down, guns, shooting, weapons, crashing into the barrier, explosions, music, dialogue, the Agent speaking, the Agent panicking, daylight, empty road, flat even lighting, more than 2 shots, extra cuts, dutch angle, tilted horizon, shaky cam, suit changing colour, car changing colour or shape, readable text, logos, extra fingers, morphing hands, morphing face, flickering texture, oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, different art style, slow dissolve, crossfade, subtitles, watermark, black bars.
+
+
+=== 07 — "LOMPATAN" (line 07: stretch the jumps, exaggerate every move, animate on twos; candid) ===
+@image1 is THE AGENT — copy his face, hair, body and suit exactly. @image2 is the STYLE REFERENCE — copy its hand-painted look, linework, brushwork, texture, palette and lighting exactly. @image3 is THE CAR — copy its exact shape and colour.
+
+6-second animated spy-film insert, 4:3 aspect ratio, ONLY 3 SHOTS with two hard cuts. No dialogue, nobody speaks. The big moment: the silver coupe hits a rock ramp beside the roadblock and FLIES over it in a huge cartoon arc across the full moon, then slams down and races away. Animated like a classic hand-drawn cartoon: big squash and stretch, exaggerated poses, smear frames, animated on twos so it snaps.
+
+STYLE: Match @image2 exactly. Clean graphic shapes, loose painterly backgrounds. Night, VERY HIGH CONTRAST: a huge bright full moon, cold blue sky, blazing headlights, deep black silhouettes.
+
+MOTION: CARTOON PHYSICS. Animated on twos with snappy timing: a short anticipation squash before the jump, the car STRETCHES long and thin as it launches, hangs in the air for a beat, then SQUASHES flat on landing and springs back to shape. Exaggerated, punchy, readable — every key pose held for a beat. Horizon level, no dutch angle.
+
+SHOT 1 (0–1.6s) — LOW, THE LAUNCH. Camera low at road level beside a sloping slab of rock at the edge of the road, horizon level. The coupe races in from the right, squashes down on its springs for a split second — then hits the rock slab and launches upward, the car body stretching long, sparks and dust exploding off the rock.
+
+SHOT 2 (1.6–4.4s) — WIDE SIDE, THE FLIGHT. Hard cut to a wide side view, horizon level: the coupe in a huge, high arc across the frame from right to left, black silhouette crossing the enormous full moon, wheels spinning, headlight beams sweeping the sky. Far below it the roadblock: the two black saloon cars across the road and the henchmen throwing themselves flat to the ground, faces turned up, mouths open. At the top of the arc the car seems to hang for a beat against the moon.
+
+SHOT 3 (4.4–6s) — THE LANDING. Hard cut to a low three-quarter rear view on the road beyond the roadblock, horizon level. The coupe slams down — the whole car SQUASHES flat with a burst of sparks and dust — springs back to shape with a bounce, its tyres scream and it rockets away down the moonlit cliff road, tail lights streaking. The roadblock left behind in the dust.
+
+AUDIO: AMBIENT SOUND ONLY — NO MUSIC. Engine screaming at full power; at 1.2s a hard bang and scrape of the car hitting the rock; a rushing whoosh of air and wind during the flight with the engine revving freely; the henchmen's shouts (no clear words); at 4.5s a huge metal SLAM of the landing, suspension clanging, tyres screeching, the engine roaring away into the distance.
+
+AVOID: the car crashing, the car falling off the cliff, the car breaking apart, explosions, fire, guns, weapons, anyone getting hit or hurt, music, dialogue, realistic physics, floaty slow drift, stiff motion, flickering texture, the car changing colour or shape between shots, convertible, modern cars, daylight, flat even lighting, more than 3 shots, extra cuts, dutch angle, tilted horizon, shaky cam, readable text, logos, oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, different art style, slow dissolve, crossfade, subtitles, watermark, black bars.
+
+
+=== 08 + 09 — "FAJAR" (CLOSER + CTA in ONE continuous shot, 10s, the Agent speaks to camera) ===
+Option A: the Agent says both lines (CTA changed to "I'll send you").
+@image1 is THE AGENT — copy his face, hair, body and suit exactly. @image2 is the STYLE REFERENCE — copy its hand-painted look, linework, brushwork, texture, palette and lighting exactly. @image3 is THE CAR — copy its exact shape and colour.
+
+10-second animated spy-film closing shot, 4:3 aspect ratio, ONE continuous shot, no cuts. Spoken English dialogue with accurate lip-sync — only the Agent speaks, exactly the lines below. Calm after the storm: at dawn, the silver coupe is parked at a lookout on the same cliff road, dusty from the night; the Agent leans against it, mission done, and talks straight to camera, holding up the sealed dossier he stole.
+
+STYLE: Match @image2 exactly. Clean graphic faces, loose painterly backgrounds. Dawn: a low warm golden sun rising over the sea behind him, a hard warm rim light on his hair and huge shoulders, soft cool blue fill on his face, long shadows, gentle sea haze.
+
+MOTION: Restrained, ice-cool micro-acting: one slow brow raise, a slow-forming smirk, small clipped mouth shapes, minimal jaw movement. Very slow push-in. Horizon perfectly level. Texture locked, no flicker.
+
+THE SHOT (0–10s). Medium shot at the Agent's eye level, horizon perfectly level, from mid-chest up, full head always in frame with headroom, the Agent slightly right of centre leaning on the roof of the silver coupe, the dusty car and the golden sea behind him. In his right hand, low at his side: the black leather dossier with the red wax seal.
+At 1s he looks straight into the lens and says calmly: "And that's what makes it look hand-made." — finishing at about 3.6s. A slow smirk. A beat.
+At 4.4s he lifts the dossier up beside his face, the red wax seal facing the camera, and says, smooth and unhurried: "Comment ANIMATION and I'll send you the skill that writes all of this for you." — finishing at about 9.3s. One heavy brow rises on "the skill". Hold on his eyes and the dossier to the end.
+Voice: smooth, low, calm British baritone, confident and unhurried.
+
+AUDIO: The dialogue clear and close on top of quiet ambience: waves breaking gently far below, a soft sea wind, distant gulls, the hot engine ticking as it cools. NO MUSIC.
+
+AVOID: music, extra dialogue, wrong words, mumbling, rushed speech, cut-off final word, exaggerated lip flapping, winking, salutes, two-finger gestures, mocking gestures, the dossier opening, readable text on the dossier, logos, cropped forehead, cropped chin, face too close, cuts, camera shake, dutch angle, tilted horizon, night, flat even lighting, suit changing colour, car changing colour or shape, extra fingers, morphing hands, morphing face, flickering texture, oil painting, impasto, thick paint strokes, glossy reflections, 3D render, photoreal, different art style, subtitles, watermark, black bars.

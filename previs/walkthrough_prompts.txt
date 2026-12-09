@@ -574,3 +574,25 @@ SHOT 4 (4.6–6s) — THE WALL OF TRAIN. Hard cut back to the low view on the ro
 AUDIO: No music. Roaring engines, crossing bell, a long steam whistle; at 2.8s a sharp CRACK of the barrier snapping, then a deep, stretched slow-motion roar with a heartbeat thump; at 4.4s a full-volume blast of the train rushing through, the black cars' tyres screeching to a stop, the thunder of the carriages.
 
 AVOID: more than 4 shots, extra close-ups, a moving camera in shot 3, the car driving on the rails, the car driving along the railway, a second railway line, the train hitting the coupe, collision with the train, crash, the train running along the road, the black cars in front of the coupe, the black cars crossing the tracks, two barrier arms, barrier duplicating or morphing, objects appearing or disappearing, the car changing shape or colour, frozen motion, stiff animation, floating face, multiple copies of the Agent, looking at the camera, music, dialogue, guns, weapons, daylight, dutch angle, tilted horizon, shaky cam, suit changing colour, text, logos, morphing hands or face, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.
+
+
+=== 06 v2 — "ROADBLOK + ONE-LINER" (dialogue: "Like, make me look drawn, not rendered." — the Agent says it to himself, candid, sets up the cartoon jump in 07) ===
+@image1 is THE AGENT'S CHARACTER SHEET: copy his face, hair, body proportions and suit exactly from it — use it only for who he is, never copy the sheet layout, never show several copies of him. @image2 is a STYLE REFERENCE ONLY: copy its hand-painted look, linework, brushwork, texture, colour palette and lighting exactly. Do NOT copy anything else from @image2 — not its person, face, pose, room, objects or framing — and never paste any part of either image into the video. Build the new scene described below.
+
+6-second cinematic animated spy-film insert, 4:3 aspect ratio, EXACTLY 3 SHOTS, two hard cuts. Night. Having escaped the train, the Agent's silver coupe speeds down a lonely mountain road — and ahead, a roadblock. He doesn't slow down. He says one calm, dry line to himself and presses a hidden red button. The Agent never looks at the camera.
+
+STYLE: Match @image2's painting style exactly. Night, very high contrast: glaring white headlights of the roadblock, blue moonlight, a huge full moon low over the road, deep shadows.
+
+ANIMATION: Bold hand-drawn cartoon animation with squash and stretch, everything keeps moving. Every object keeps its exact shape and count from shot to shot. Horizon level, no dutch angle.
+
+ONLY THESE OBJECTS: one silver 1960s British sports coupe (the Agent: charcoal-black suit, white shirt open at the collar, no tie); one straight mountain road; ONE roadblock: two black 1960s saloon cars parked nose-to-nose across the road with their headlights on, three men in dark suits standing beside them; one huge full moon above the road. Nothing else.
+
+SHOT 1 (0–1.8s) — THE ROADBLOCK. Camera low on the road behind the coupe, looking straight down the road, horizon level. The silver coupe races away from camera. Far ahead, the two black cars block the road, their headlights glaring straight back at us, the men's long shadows stretching on the asphalt, the full moon hanging huge just above them.
+
+SHOT 2 (1.8–4.6s) — THE LINE. Medium close-up of the Agent in profile, seen from the passenger seat, one hand on the wheel, the roadblock's white headlights growing brighter on his face. Eyes locked on the road ahead, a faint, confident smile. He says calmly, to himself: "Like, make me look drawn, not rendered." His lips sync clearly to the words.
+
+SHOT 3 (4.6–6s) — THE BUTTON. Close-up of the walnut dashboard: his hand flips open a small chrome cover and presses a red button. The whole car squashes low on its springs, coiled and ready to launch, the headlights flaring in. Cut on the squash.
+
+AUDIO: No music. Roaring engine, wind, a distant shout from the roadblock; the Agent's line spoken clearly and calmly in a deep British voice; a crisp metal click of the cover, a heavy spring CLUNK as the car squashes down.
+
+AVOID: more than 3 shots, the Agent looking at the camera, eye contact with the lens, the Agent talking to anyone else, a second coupe, extra cars, cars in front of the camera in shot 1, roadblock changing or duplicating, objects appearing or disappearing, the car changing shape or colour, frozen motion, stiff animation, floating face, multiple copies of the Agent, music, guns, weapons, shooting, daylight, dutch angle, tilted horizon, shaky cam, suit changing colour, text, logos, morphing hands or face, flicker, oil painting, impasto, 3D render, photoreal, different art style, crossfade, subtitles, watermark, black bars.

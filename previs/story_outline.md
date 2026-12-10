@@ -173,3 +173,16 @@ Chronology: board -> armoury -> railway (on the way in) -> lets himself be captu
 | 9 | 09 | Char2 the Veteran, to camera | to do | "Comment ANIMATION and he'll send you the skill that writes all of this for you." (optional 1 s flashback: the trapdoor escape) |
 
 UPDATE v8.1: 05a = THE BLUEPRINT (casino rejected). 07 split into 07A brawl (Veteran bare-fisted, slow-mo moment) / 07B Baron fight (the Baron dodges, punches the Agent, the Veteran's uppercut, detonator clicks under the desk) / 07C escape (the Baron grabs the Veteran's ankle, the Veteran waves the Agent away, slow-mo dive out of the doors, fireball swallows the Veteran). No window throw. Twist reveal in 08: a 1 s flashback of the Veteran rolling into a hidden trapdoor under the desk as the fire hits.
+
+## Concept B — "The Night Train" (the Agent + the Veteran)
+Two characters only: the Agent (speaks every line) and the Veteran (silent mentor: he never speaks; he teaches by showing, the Agent copies). Setting: a 1960s luxury sleeper train crossing snowy mountains at night; the Baron's courier carries the dossier on board.
+
+| # | Line | Scene |
+|---|------|-------|
+| HOOK | Agent: "Wanna know how to do it?" | Night, the train roaring along a cliff. The Agent hangs off the side of a carriage, coat whipping in the wind. A hand grabs his wrist: the Veteran, kneeling calmly on the roof, hauls him up. On the roof, the Agent looks into the camera and says the line. |
+| 04 | VO "pick ONE image as the reference" | Earlier: the dining car. The Veteran slides a spread of photos across the white tablecloth, then taps just ONE: the Baron's courier, two tables away. |
+| 05 | VO "write the words professional animators use..." | The Veteran opens a crocodile-leather briefcase of gadgets; each item clicks into the light as the VO lists the words. |
+| 06 | Agent: "make me look drawn, not rendered" | Sleeper compartment: the Veteran disguises the Agent as a train conductor; the last touch is a pencil moustache DRAWN on with an eyebrow pencil. The Agent checks the mirror and says the line. |
+| 07 | VO "stretch the jumps, exaggerate, snap" | The disguise is blown: cartoon fight in the narrow corridor, a stretched leap across the gap between carriages, the Veteran pulls the coupling pin; the rear carriage full of henchmen drops away into the night. |
+| CLOSER 08 | Agent: "And that's what makes it look hand-made." | Dawn: the train bursts out of a tunnel into a sunlit snowy valley. On the open observation deck, the Agent holds the dossier and says the line to camera. |
+| CTA 09 | Agent: "Comment ANIMATION and he'll send you the skill that writes all of this for you." | He holds up the red-sealed dossier; behind him the Veteran raises his coffee cup in a silent toast. |

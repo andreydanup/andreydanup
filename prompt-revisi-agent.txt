@@ -1,6 +1,4 @@
-@Image 1 is THE AGENT'S CHARACTER SHEET and @Image 3 is THE BARON'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of anyone. @Image 2 is THE STYLE REFERENCE: copy its exact look — the way the characters are drawn, its soft painted shading, linework, colour palette and texture — but ignore its framing, background and the burned-in "Of course" caption. Use it for the look only.
-
-THE VETERAN has no reference image; draw him from this description in the same style: an original older spy in his late fifties, tall and broad, silver-grey hair combed straight back, a short neat grey beard, a deeply lined weathered face, dark narrow eyes under heavy grey brows, a slightly crooked nose broken long ago. He wears a black tuxedo, white dress shirt and black bow tie.
+@Image 1 is THE AGENT'S CHARACTER SHEET, @Image 3 is THE VETERAN'S CHARACTER SHEET and @Image 4 is THE BARON'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of anyone. @Image 2 is THE STYLE REFERENCE: copy its exact look — the way the characters are drawn, its soft painted shading, linework, colour palette and texture — but ignore its framing, background and the burned-in "Of course" caption. Use it for the look only.
 
 STYLE: hand-painted 2D stylized animation, like a painted graphic-novel frame in motion. Exaggerated angular anatomy: long chiselled jaws, heavy brows, sharp angular ears, strong noses. Warm peach skin with a rosy painted flush on the cheeks, nose and ears. Crisp dark outlines of varying weight, flat cel shadows blended with soft painted gradients, visible dry-brush strokes and a matte paper grain over every surface. Warm amber, ochre and tobacco-brown palette with deep charcoal shadows. Not 3D, not glossy anime, not photoreal, no plastic skin.
 
@@ -12,14 +10,14 @@ SHOT 2 (2.5–5s) — wide reveal. The camera pulls back slowly to show the whol
 
 SHOT 3 (5–7.5s) — close-up on THE AGENT's face. He puts a thick cigar between his lips, flicks open a brass lighter and lights it; the small orange flame lights his jaw, nose and brows from below, the cigar tip glows and he lets out a slow curl of smoke. He snaps the lighter shut.
 
-SHOT 4 (7.5–12s) — medium close-up, chest up, framed like @Image 2: THE VETERAN faces the camera, the lit cork board and green lamp behind him, THE AGENT out of focus in the background with cigar smoke drifting past the lamp. THE VETERAN gives a dry, knowing half-smile and speaks straight into the camera in a low, gravelly, unhurried voice, with lip-sync matching every word:
+SHOT 4 (7.5–13s) — medium close-up, chest up, framed like @Image 2: THE AGENT takes the cigar out of his mouth and holds it low between two fingers, smoke drifting up past his face, the lit cork board and green lamp behind him, THE VETERAN small and out of focus in the background, standing still and silent. THE AGENT looks straight into the camera, gives a slow, confident smirk and speaks in a deep, smooth, amused voice, with lip-sync matching every word:
 "Comment ANIMATION and he'll send you the skill that writes all of this for you."
-On "he'll" he tilts his head toward THE AGENT behind him; on "all of this" his eyes flick to the crossed-out board; he ends holding eye contact.
+On "all of this" he tips the cigar back toward the crossed-out board; he ends on a half-smile and holds eye contact.
 
-ACTING: both men are calm and in control; small, deliberate movements, no big gestures. THE AGENT never speaks. THE BARON appears only in the photo.
+ACTING: THE AGENT is calm, sly and in control; small, deliberate movements, no big gestures. THE VETERAN never speaks and never moves his lips. THE BARON appears only in the photo.
 
 CAMERA: slow, steady moves; clean hard cuts between shots; shallow depth of field; consistent warm lamp-light on every shot.
 
-AUDIO: only THE VETERAN speaks, only the line above. Quiet room tone, marker squeak, the click and flick of the lighter, the soft crackle of the cigar catching, a low tense jazz bass underneath.
+AUDIO: only THE AGENT speaks, only the line above. Quiet room tone, marker squeak, the click and flick of the lighter, the soft crackle of the cigar catching, a low tense jazz bass underneath.
 
-NEGATIVE: no subtitles, no captions, no on-screen text, no watermark, no extra characters, no duplicate copies of any character, no character-sheet panels or grid layout, no face morphing, no change of outfit between shots, no resemblance to any real actor.
+NEGATIVE: no subtitles, no captions, no on-screen text, no watermark, no extra characters, no duplicate copies of any character, no character-sheet panels or grid layout, no face morphing, no change of outfit between shots, no cigar in his mouth while he speaks.

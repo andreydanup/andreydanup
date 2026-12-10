@@ -1,0 +1,25 @@
+@Image 1 is THE AGENT'S CHARACTER SHEET, @Image 3 is THE VETERAN'S CHARACTER SHEET and @Image 4 is THE BARON'S CHARACTER SHEET: copy each one's face, hair, body and clothes exactly — use them only for who they are, never copy the sheet layout, never show several copies of anyone. @Image 2 is THE STYLE REFERENCE: copy its exact look — the way the characters are drawn, its soft painted shading, linework, colour palette and texture — but ignore its framing, background and the burned-in "Of course" caption. Use it for the look only.
+
+STYLE: hand-painted 2D stylized animation, like a painted graphic-novel frame in motion. Exaggerated angular anatomy: long chiselled jaw, heavy dark brows, sharp angular ears, strong straight nose, swept-back dark-brown hair with a few loose strands. Warm peach skin with a rosy painted flush on the cheeks, nose and ears. Crisp dark outlines of varying weight, flat cel shadows blended with soft painted gradients, visible dry-brush strokes and a matte paper grain over every surface. Warm amber, ochre and tobacco-brown palette with deep charcoal shadows. Not 3D, not glossy anime, not photoreal, no plastic skin.
+
+SETTING: a dim private office at night. One wall is a cork board covered in pinned black-and-white photos, yellow notes, maps and red string; most photos are crossed out with red marker X's. A green banker's lamp hangs above the board and is the main light, warm and pooled; the rest of the room falls into soft brown darkness. A dark wooden desk sits under the board.
+
+SHOT 1 (0–2s) — extreme close-up on the cork board. THE AGENT's hand, in a black suit sleeve with a white cuff, pins a black-and-white photo of THE BARON to the board, then draws a thick red X over it with a red marker in two quick strokes. The marker squeaks on the paper.
+
+SHOT 2 (2–4s) — medium-wide. THE AGENT stands beside the board under the green lamp, caps the marker, sets it on the desk and turns his head to the right, toward someone off-screen.
+
+SHOT 3 (4–6s) — over-the-shoulder from behind THE VETERAN (back of his head and tuxedo shoulder in the dark foreground on the left). THE AGENT stands by the desk in the background. THE VETERAN tosses a small ring of brass keys underhand; the keys spin through the air toward THE AGENT.
+
+SHOT 4 (6–7s) — close-up on THE AGENT's hand snapping shut around the keys, the key ring dangling between his fingers, dark background.
+
+SHOT 5 (7–12s) — medium close-up, chest up, framed like @Image 2: THE AGENT faces the camera with the keys loose in one hand, the lit cork board and green lamp behind him, THE VETERAN standing still and out of focus in the background with his hands in his pockets. THE AGENT gives a slow, confident smirk, raises his eyebrows slightly and speaks directly to the camera in a deep, smooth, amused voice, with lip-sync matching every word:
+"Comment ANIMATION and he'll send you the skill that writes all of this for you."
+On "Comment ANIMATION" he gives the keys a small flick toward the lens; on "all of this" he tilts his head back toward the crossed-out board; he ends on a half-smile and holds eye contact.
+
+ACTING: THE AGENT is calm, sly and in control; small, deliberate movements, no big gestures. THE VETERAN only moves to throw the keys and never speaks. THE BARON appears only in the photo.
+
+CAMERA: slow, steady push-ins; clean hard cuts between shots; shallow depth of field; consistent warm lamp-light on every shot.
+
+AUDIO: only THE AGENT speaks, only the line above. Quiet room tone, marker squeak, the jingle of keys in the air and the snap of the catch, a low tense jazz bass underneath.
+
+NEGATIVE: no subtitles, no captions, no on-screen text, no watermark, no extra characters, no duplicate copies of any character, no character-sheet panels or grid layout, no face morphing, no change of outfit between shots.

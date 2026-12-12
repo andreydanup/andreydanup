@@ -11,5 +11,5 @@ The reference image shows a ruined mountain dojo; draw the same place from a new
 ```
 
 ## How to use
-- Video: upload plate 1 (and 2) after the three references → @image4 (and @image5). Add after the @image3 sentence: "@image4 and @image5 are the location: match their architecture, layout, rain and colours, ignoring nothing but the camera angle."
+- Video: upload plate 1 (and 2) after the three references → @image4 (and @image5). Add after the @image3 sentence: "@image4 and @image5 are the location: match their architecture, layout, rain and colours, while the camera angles come from @image3."
 - Manga page: add plate 1 as the third reference and add: "The third reference image defines the location: keep its architecture and layout, drawn in black-and-white ink."

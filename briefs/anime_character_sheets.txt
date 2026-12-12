@@ -22,3 +22,27 @@ PRESERVE EXACTLY:
 - every pose, proportion and expression
 - the power effect in the action pose (ink hand / sound rings)
 ONLY CHANGE: colour artwork becomes black-and-white manga ink with screentone. 100% identical otherwise.
+
+
+=== REVISION v2 — 4-VIEW TURNAROUND ONLY (front, left side, right side, back; one plain full-body pose; no expressions, no power pose). Nano Banana Pro, 16:9, 2k. Attach the approved v1 sheet as the reference image. ===
+
+--- 1A v2. TSUMUGI AOBA — colour turnaround ---
+Use the attached image as the design reference for this character: copy her face, hair, clothes and accessories exactly.
+A full-colour character turnaround sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart, hard-edged cel shading with deep black shadows, crisp highlights, on a flat light-grey background. Exactly four full-body drawings of the same girl standing side by side in one row, all at the same scale with feet on the same baseline: front view, left-side profile view, right-side profile view, and back view. The same calm neutral standing pose in all four, arms relaxed at her sides, expression cool and expressionless.
+The girl: Tsumugi Aoba, 17, slim and wiry, sharp narrow dark-grey eyes with a thin red ring around each iris, a small adhesive bandage on her right cheek, shoulder-length layered black wolf-cut hair with one pure-white streak in the left side of her fringe. She wears an oversized knee-length black coat with a tall stiff stand-up collar that hides her chin, deep crimson inner lining, three silver toggle buttons, sleeves pushed to the elbow; a black turtleneck, loose black cargo trousers and chunky white high-top sneakers; a thin red cord with a tiny wooden calligraphy-brush charm tied around her left wrist. Identical in all four views.
+Palette of 60% ink black, 25% cool grey and white, 15% deep crimson. Clean sheet carrying only the four drawings, with empty margins.
+
+--- 1B v2. GONJI HIBIKI — colour turnaround ---
+Use the attached image as the design reference for this character: copy his face, hair, clothes and props exactly.
+A full-colour character turnaround sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart, hard-edged cel shading with deep black shadows, crisp highlights, on a flat light-grey background. Exactly four full-body drawings of the same man standing side by side in one row, all at the same scale with feet on the same baseline: front view, left-side profile view, right-side profile view, and back view. The same calm neutral standing pose in all four, arms relaxed at his sides, the mallet held loosely in his right hand, expression calm.
+The man: Gonji Hibiki, 34, very tall and heavily muscled with broad shoulders, a square jaw, a heavy brow over narrow hooded eyes with dark rings beneath, a thin pale scar running diagonally across the bridge of his nose. His head is shaved on both sides, leaving one long thick black braid that falls from the crown to his waist. He wears an open white haori with frayed sleeves over a bare chest marked with rows of thin vertical burn-scar stripes, loose black hakama trousers and straw sandals; a cracked bronze temple bell the size of a melon hangs on a heavy iron chain across his chest, and he holds a short dark wooden striking mallet in his right hand. Identical in all four views.
+Palette of 55% white and pale grey, 30% black, 15% burnished bronze-gold. Clean sheet carrying only the four drawings, with empty margins.
+
+--- 2 v2. CONVERT A COLOUR TURNAROUND TO A B/W MANGA TURNAROUND (NBP edit; attach the approved colour turnaround) ---
+Edit the image: turn this colour character turnaround into a black-and-white manga character turnaround.
+CHANGE: redraw the whole sheet as printed manga art — pure black ink lineart with varied line weight, solid black fills for the darkest areas, grey tones rendered as fine screentone dot patterns, crisp white highlights, on a pure white background.
+PRESERVE EXACTLY:
+- the layout: the same four full-body views in one row, their positions, sizes and baseline
+- every design detail: face, eyes, hair and its white streak or braid, scars and marks, clothing, accessories, props
+- the pose and proportions in every view
+ONLY CHANGE: colour artwork becomes black-and-white manga ink with screentone. 100% identical otherwise.

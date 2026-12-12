@@ -128,3 +128,18 @@ Palette of 55% white and pale grey, 30% black, 15% warm tan skin. Clean sheet ca
 --- Optional face lock: add this line at the top and attach the old approved sheet ---
 Tsumugi: Use the attached image only for her face and hair; leave out every prop and accessory it shows.
 Gonji: Use the attached image only for his face, braid and tattoos; leave out the bell, chain and mallet it shows.
+
+
+=== GONJI v7 — tattoos removed, a few plain scars (Nano Banana 3 edit, attach the v6 sheet, 4:3, 4k) ===
+Edit the image: remove all of the man's tattoos and give him a few old scars instead.
+CHANGE: erase every tattoo from his chest, abdomen, arms, forearms and neck, leaving clean warm tan skin with the same muscle shading. Add only three old healed scars, drawn as thin pale raised lines slightly lighter than his skin: one long diagonal scar across his chest from the left collarbone down to the right side of his ribs, one short horizontal scar across the outside of his right forearm, and one small scar on the left side of his abdomen. Show the same three scars in every drawing where that skin is visible.
+PRESERVE EXACTLY:
+- his face, the scar across the bridge of his nose, his eyes and expression
+- the shaved sides of his head and the long black braid
+- the open white haori with frayed sleeves, the black hakama, the black sash and the straw sandals
+- the layout: one full-body view on the left and the four close-ups on the right, their positions, sizes, poses and angles
+- the drawing style, line weight, cel shading, colours and light-grey background
+ONLY CHANGE: tattoos become clean skin with three old scars. 100% identical otherwise.
+
+--- UPDATED IDENTITY LINE for Gonji (replaces the tattoo description) ---
+his bare chest and arms clean except for three old pale scars: a long diagonal scar across his chest from the left collarbone to the right ribs, a short scar across his right forearm and a small scar on the left side of his abdomen

@@ -1,0 +1,24 @@
+=== CONCEPT A — "INK & BELL" — CHARACTER SHEETS (Nano Banana Pro; aspect 16:9 and resolution 2k set in the UI) ===
+Order: 1) colour sheet of each character  2) convert each approved colour sheet to a B/W manga sheet with the edit prompt (same design, guaranteed match).
+
+--- 1A. TSUMUGI AOBA — colour anime sheet ---
+A full-colour character design sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart, hard-edged cel shading with deep black shadows, crisp highlights, on a flat light-grey background. The same girl appears six times, identical design in every drawing: a full-body front view, a full-body side view facing left and a full-body back view standing in a row on the left two-thirds; on the right, three head-and-shoulders expressions stacked vertically, cool and expressionless, a wide toothy battle grin, and a furious shout; below them, one dynamic full-body action pose.
+The girl: Tsumugi Aoba, 17, slim and wiry, sharp narrow dark-grey eyes with a thin red ring around each iris, a small adhesive bandage on her right cheek, shoulder-length layered black wolf-cut hair with one pure-white streak in the left side of her fringe. She wears an oversized knee-length black coat with a tall stiff stand-up collar that hides her chin, deep crimson inner lining, three silver toggle buttons, sleeves pushed to the elbow; a black turtleneck, loose black cargo trousers and chunky white high-top sneakers; a thin red cord with a tiny wooden calligraphy-brush charm tied around her left wrist. Consistent in all drawings.
+In the action pose she crouches low, right arm thrust forward, and her shadow rises off the floor behind her as glossy liquid black ink forming a giant clawed hand; black ink veins crawl up her right arm from fingertips to shoulder.
+Palette of 60% ink black, 25% cool grey and white, 15% deep crimson. Clean sheet carrying only the drawings, with empty margins.
+
+--- 1B. GONJI HIBIKI — colour anime sheet ---
+A full-colour character design sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart, hard-edged cel shading with deep black shadows, crisp highlights, on a flat light-grey background. The same man appears six times, identical design in every drawing: a full-body front view, a full-body side view facing right and a full-body back view standing in a row on the left two-thirds; on the right, three head-and-shoulders expressions stacked vertically, a serene smile with eyes closed, a mocking sideways grin, and a roaring battle cry; below them, one dynamic full-body action pose.
+The man: Gonji Hibiki, 34, very tall and heavily muscled with broad shoulders, a square jaw, a heavy brow over narrow hooded eyes with dark rings beneath, a thin pale scar running diagonally across the bridge of his nose. His head is shaved on both sides, leaving one long thick black braid that falls from the crown to his waist. He wears an open white haori with frayed sleeves over a bare chest marked with rows of thin vertical burn-scar stripes, loose black hakama trousers and straw sandals; a cracked bronze temple bell the size of a melon hangs on a heavy iron chain across his chest, and he holds a short dark wooden striking mallet in his right hand. Consistent in all drawings.
+In the action pose he swings the mallet into the bell, and concentric rings of golden sound energy ripple outward from it, cracking the ground beneath his sandals.
+Palette of 55% white and pale grey, 30% black, 15% burnished bronze-gold. Clean sheet carrying only the drawings, with empty margins.
+
+--- 2. CONVERT A COLOUR SHEET TO A B/W MANGA SHEET (NBP edit; attach the approved colour sheet) ---
+Edit the image: turn this colour character sheet into a black-and-white manga character sheet.
+CHANGE: redraw the whole sheet as printed manga art — pure black ink lineart with varied line weight, solid black fills for the darkest areas, grey tones rendered as fine screentone dot patterns, crisp white highlights, a few speed lines and ink splashes around the action pose, on a pure white background.
+PRESERVE EXACTLY:
+- the layout, the number of drawings, their positions and sizes
+- every design detail: face, eyes, hair and its white streak or braid, scars and marks, clothing, accessories, props
+- every pose, proportion and expression
+- the power effect in the action pose (ink hand / sound rings)
+ONLY CHANGE: colour artwork becomes black-and-white manga ink with screentone. 100% identical otherwise.

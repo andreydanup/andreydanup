@@ -48,7 +48,7 @@ PRESERVE EXACTLY:
 ONLY CHANGE: colour artwork becomes black-and-white manga ink with screentone. 100% identical otherwise.
 
 
-=== REVISION v3 — 1 FULL BODY + 4 FACE CLOSE-UPS (front, left profile, right profile, back of head). Nano Banana Pro, 16:9, 2k. Attach the approved sheet as the reference image. ===
+=== REVISION v3 — 1 FULL BODY + 4 FACE CLOSE-UPS (front, left profile, right profile, back of head). Nano Banana Pro, 4:3 (changed from 16:9), 2k. Attach the approved sheet as the reference image. ===
 
 --- 1A v3. TSUMUGI AOBA ---
 Use the attached image as the design reference for this character: copy her face, hair, clothes and accessories exactly.

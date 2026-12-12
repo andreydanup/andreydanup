@@ -3,7 +3,7 @@ Format per strip: one wide B/W manga strip of 3 slanted panels, like reference 2
 Summons:
 - Tsumugi -> THE INK WOLF: a colossal wolf made of liquid black ink rising out of her shadow; brush-stroke fur that drips, SIX glowing red eyes, a jaw that splits wide; she stands on its head.
 - Gonji -> THE GOLDEN TOLL GUARDIAN: a colossal gilded temple-guardian statue with SIX arms, a calm half-closed-eye face, cracked gold skin, a giant bronze bell set in its chest, each hand holding a temple bell; his tattoos glow gold when he calls it.
-Location: dusk, an empty city intersection under an elevated railway, neon signs off, rain-wet asphalt, parked cars.
+Location: a ruined mountain dojo on a cliff edge at dusk in heavy rain — collapsed wooden training hall, stone courtyard with toppled lanterns and training dummies, an old wooden bell tower, cedar forest, a sheer drop to a misty valley. The summons fight in the air above the valley. (Earlier city version replaced.)
 
 | Strip | Panel | Framing / angle | Action |
 |---|---|---|---|

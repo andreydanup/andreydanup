@@ -94,3 +94,20 @@ PRESERVE EXACTLY:
 - every design detail: face, eyes, hair and its white streak or braid, scars and marks, clothing, accessories, props
 - the pose, angles and proportions in every drawing
 ONLY CHANGE: colour artwork becomes black-and-white manga ink with screentone. 100% identical otherwise.
+
+
+=== GONJI v5 — THAI SACRED-SCRIPT TATTOOS instead of the burn-scar stripes ===
+
+--- EDIT (NBP; attach the latest approved Gonji sheet; 4:3, 2k) ---
+Edit the image: give the man full-body sacred tattoos in place of his burn-scar stripes.
+CHANGE: remove the thin vertical burn-scar stripes from his chest and cover his skin with dense black Thai Sak Yant style sacred tattoos in fine, crisp hand-poked line-work, matte black ink that follows the curves of his muscles: a large nine-spire temple design (Gao Yord) in the centre of his chest behind the bell, five horizontal rows of flowing sacred script (Hah Taew) across his collarbones and shoulders, columns of curling sacred script running down both arms to the wrists, a crouching tiger design on each forearm, a band of script wrapping the sides of his neck below the jaw, and script continuing over his abdomen. Show the same tattoos in every drawing where that skin is visible.
+PRESERVE EXACTLY:
+- his face, which stays clean with no tattoos, the scar across his nose, his eyes and expression
+- the shaved sides of his head and the long black braid
+- the white haori, black hakama, straw sandals, the cracked bronze bell, the iron chain and the wooden mallet
+- the layout: one full-body view on the left and the four face close-ups on the right, their positions, sizes, poses and angles
+- the drawing style, line weight, cel shading, colours and light-grey background
+ONLY CHANGE: burn-scar stripes become full-body Thai sacred-script tattoos. 100% identical otherwise.
+
+--- UPDATED IDENTITY LINE for Gonji in every future prompt (replaces "a bare chest marked with rows of thin vertical burn-scar stripes") ---
+over a bare chest and arms covered in dense black Thai Sak Yant style sacred tattoos in fine crisp line-work — a nine-spire temple design in the centre of his chest, rows of flowing sacred script across his collarbones, shoulders and abdomen, columns of script down both arms, a crouching tiger on each forearm and a band of script around the sides of his neck, his face left clean

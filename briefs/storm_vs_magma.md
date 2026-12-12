@@ -19,3 +19,13 @@ Row five, left to right: panel one, a speed-line blur as she vanishes in a strea
 Row six, left to right: panel one, a close shot of the lightning sphere piercing straight through the fireball and into the demon's chest; panel two, a stark white impact frame: the demon's black silhouette with a burst of lightning exploding out of his back; panel three, the demon crumbling, its magma armour falling away in burning chunks to reveal the human man inside, a hole through his chest; panel four, the man on his knees, his right arm gone, blood pooling around him, head bowed, his braid burnt short, a faint sad smile; panel five, the girl walking away with her back to him, her body fading back to human, blood on her face, lightning fizzling off her fingers; panel six, a wide shot of the man's body crumbling into ash and embers that drift on the wind past the girl as she pulls her collar up.
 Wordless panels: artwork only, with clean white gutters and no speech balloons.
 ```
+
+## Hero frame — colour clash (Nano Banana 3, 16:9, 4k)
+References: 1 = Tsumugi sheet v6, 2 = Gonji sheet v8, 3 = row 1 panel 4 crop (composition only).
+
+```
+A full-colour anime key visual of a battle anime, the decisive clash between two fighters. The first reference image defines the girl and the second reference image defines the tall man with the long braid: copy their faces, hair and clothes exactly. The third reference image gives only the composition and camera angle: copy its layout and redraw it in full colour.
+A wide shot of a ruined mountain dojo courtyard on a bright, windy afternoon. In the centre the two fighters meet head-on in a blinding explosion: on the left the girl lunges forward low, coat flaring behind her, driving a screaming sphere of blue-white lightning and wind spinning between her palms, three lightning rings orbiting it; on the right the tall man drives his right fist forward wrapped in roaring orange fire, haori whipping, braid flying. Where the sphere and the fist meet, a starburst of jagged energy shards explodes outward, cracks race across the flagstones, slabs of stone lift into the air and dust and leaves are blown sideways.
+Behind them stands a wooden dojo hall with a curved tiled roof among dark cedar trees, jagged mountain peaks and towering white clouds against a deep blue sky. Stone lanterns stand in the foreground at both edges.
+Lighting split down the middle: the left half lit electric cyan and blue-white by her lightning, the right half lit blazing orange and gold by his fire, magenta and white sparks at the impact point, deep coloured shadows on the stone. Sharp clean lineart, cel shading with hard two-tone shadows, glowing effect layers, painted anime background art, speed lines radiating from the impact.
+```

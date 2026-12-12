@@ -20,12 +20,12 @@ Row six, left to right: panel one, a close shot of the lightning sphere piercing
 Wordless panels: artwork only, with clean white gutters and no speech balloons.
 ```
 
-## Hero frame — colour clash, cloud summit (Nano Banana 3, 16:9, 4k)
+## Hero frame — colour clash, cloud summit (Nano Banana 3, 4:3, 4k)
 References: 1 = Tsumugi sheet v6, 2 = Gonji sheet v8.
 
 ```
 A full-colour anime key visual of a battle anime, the decisive clash between two fighters. The first reference image defines the girl and the second reference image defines the tall man with the long braid: copy their faces, hair and clothes exactly.
-A low wide shot on the flat, cracked stone summit of a mountain high above a sea of clouds on a clear, windy afternoon. In the centre the two fighters meet head-on in a blinding explosion: on the left the girl lunges forward low, coat flaring behind her, driving a screaming sphere of blue-white lightning and wind spinning between her palms, three lightning rings orbiting it; on the right the tall man drives his right fist forward wrapped in roaring orange fire, haori whipping, braid flying. Where the sphere and the fist meet, a starburst of jagged energy shards explodes outward, cracks race across the stone, slabs lift into the air and dust is blown sideways in a ring.
-Around them lies a wide plateau of grey stone slabs with broken, toppled ancient stone pillars, two tall cracked pillars framing the foreground edges; beyond the summit edge a white sea of clouds stretches to jagged peaks under a deep blue sky.
+A low wide shot in a 4:3 frame on the flat, cracked stone summit of a mountain high above a sea of clouds on a clear, windy afternoon. In the centre the two fighters meet head-on in a blinding explosion: on the left the girl lunges forward low, coat flaring behind her, driving a screaming sphere of blue-white lightning and wind spinning between her palms, three lightning rings orbiting it; on the right the tall man drives his right fist forward wrapped in roaring orange fire, haori whipping, braid flying. Where the sphere and the fist meet, a starburst of jagged energy shards explodes outward, cracks race across the stone, slabs lift into the air and dust is blown sideways in a ring.
+Around them lies a wide plateau of grey stone slabs with broken, toppled ancient stone pillars, two tall cracked pillars framing the left and right edges from the bottom of the frame to near the top; the fighters and the explosion fill the middle band of the frame, the cracked stone floor fills the lower third, and the upper third shows the white sea of clouds stretching to jagged peaks under a deep blue sky.
 Lighting split down the middle: the left half lit electric cyan and blue-white by her lightning, the right half lit blazing orange and gold by his fire, magenta and white sparks at the impact point, deep coloured shadows on the stone. Sharp clean lineart, cel shading with hard two-tone shadows, glowing effect layers, painted anime background art, speed lines radiating from the impact.
 ```

@@ -70,3 +70,27 @@ PRESERVE EXACTLY:
 - every design detail: face, eyes, hair and its white streak or braid, scars and marks, clothing, accessories, props
 - the pose, angles and proportions in every drawing
 ONLY CHANGE: colour artwork becomes black-and-white manga ink with screentone. 100% identical otherwise.
+
+
+=== REVISION v4 (4:3 layout) — 1 FULL BODY + 4 FACE CLOSE-UPS (front, left profile, right profile, back of head). Nano Banana Pro, 4:3, 2k. Attach the approved sheet as the reference image. ===
+
+--- 1A v3. TSUMUGI AOBA ---
+Use the attached image as the design reference for this character: copy her face, hair, clothes and accessories exactly.
+A full-colour character sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart, hard-edged cel shading with deep black shadows, crisp highlights, on a flat light-grey background. Exactly five drawings of the same girl. On the left 40% of the sheet, one tall full-body front view filling the full height, standing calmly in a neutral pose, arms relaxed at her sides, head to feet. On the right 60%, four large head-and-shoulders close-ups arranged in a neat two-by-two grid of equal squares, all at the same scale with a calm, cool expression: front view, left-side profile, right-side profile, and the back of her head.
+The girl: Tsumugi Aoba, 17, slim and wiry, sharp narrow dark-grey eyes with a thin red ring around each iris, a small adhesive bandage on her right cheek, shoulder-length layered black wolf-cut hair with one pure-white streak in the left side of her fringe. She wears an oversized knee-length black coat with a tall stiff stand-up collar that hides her chin, deep crimson inner lining, three silver toggle buttons, sleeves pushed to the elbow; a black turtleneck, loose black cargo trousers and chunky white high-top sneakers; a thin red cord with a tiny wooden calligraphy-brush charm tied around her left wrist. Identical in all five drawings.
+Palette of 60% ink black, 25% cool grey and white, 15% deep crimson. Clean sheet carrying only the five drawings, with empty margins.
+
+--- 1B v3. GONJI HIBIKI ---
+Use the attached image as the design reference for this character: copy his face, hair, clothes and props exactly.
+A full-colour character sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart, hard-edged cel shading with deep black shadows, crisp highlights, on a flat light-grey background. Exactly five drawings of the same man. On the left 40% of the sheet, one tall full-body front view filling the full height, standing calmly in a neutral pose, arms relaxed at his sides, the mallet held loosely in his right hand, head to feet. On the right 60%, four large head-and-shoulders close-ups arranged in a neat two-by-two grid of equal squares, all at the same scale with a calm expression: front view, left-side profile, right-side profile, and the back of his head showing the braid.
+The man: Gonji Hibiki, 34, very tall and heavily muscled with broad shoulders, a square jaw, a heavy brow over narrow hooded eyes with dark rings beneath, a thin pale scar running diagonally across the bridge of his nose. His head is shaved on both sides, leaving one long thick black braid that falls from the crown to his waist. He wears an open white haori with frayed sleeves over a bare chest marked with rows of thin vertical burn-scar stripes, loose black hakama trousers and straw sandals; a cracked bronze temple bell the size of a melon hangs on a heavy iron chain across his chest, and he holds a short dark wooden striking mallet in his right hand. Identical in all five drawings.
+Palette of 55% white and pale grey, 30% black, 15% burnished bronze-gold. Clean sheet carrying only the five drawings, with empty margins.
+
+--- 2 v3. CONVERT TO B/W MANGA (NBP edit; attach the approved colour sheet) ---
+Edit the image: turn this colour character sheet into a black-and-white manga character sheet.
+CHANGE: redraw the whole sheet as printed manga art — pure black ink lineart with varied line weight, solid black fills for the darkest areas, grey tones rendered as fine screentone dot patterns, crisp white highlights, on a pure white background.
+PRESERVE EXACTLY:
+- the layout: one full-body view on the left 40% and the four face close-ups in a two-by-two grid on the right 60%, their positions and sizes
+- every design detail: face, eyes, hair and its white streak or braid, scars and marks, clothing, accessories, props
+- the pose, angles and proportions in every drawing
+ONLY CHANGE: colour artwork becomes black-and-white manga ink with screentone. 100% identical otherwise.

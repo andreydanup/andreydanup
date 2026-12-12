@@ -39,3 +39,14 @@ Story (horror twist, ~8 beats):
 8. The girl stands in the dust with long claws, back to camera, then turns her head with the creepy grin. End.
 Cuts in the top half at about 0.5, 1.5, 4, 7.5, 11.4, 14.5, 15.3, 19, 21.9, 23.3, 26.3 s.
 Take-aways for our version: one continuous story told in ~8 beats; each beat = 3 manga panels that the anime matches shot for shot (same framing, same pose); manga is clean screentone B/W with speed lines; a twist ending held on a character's face.
+
+## Reference 2 — the evolving.ai reel itself (uploaded snapgram mp4, 45.2 s, 30 fps, 720x1280 9:16, with audio)
+Layout, top to bottom, on black:
+- Tweet-style header: round "EVOLVING AI" avatar, "Evolving AI" + blue check, "@evolving.ai".
+- Headline: "AI can now turn manga pages into anime". Body: "Fans no longer have to wait years for their favorite manga to get an anime adaptation." (static for the whole reel)
+- Anime, 16:9, full width; logo top-right "Higgsfield HAPPY WAN" (white, italic bold).
+- Manga strip directly under it, same width, ~3 slanted panels with thin white diagonal gutters, B/W screentone.
+- Black empty band at the bottom.
+Rhythm: the strip changes ~every 2–3 s (cuts at ~3, 6, 8.2, 9.7, 12.2, 15.3, 16.5, 17.3, 19.3, 21.8, 23.8, 25.7, 27.8, 29.8, 32.8, 35.7, 37.8, 40.3 s), ~15 strips x 3 panels; the anime matches each panel's framing and pose.
+Story (city street fight): a white-blonde girl in an oversized red coat vs a man in black with a topknot, both throwing glowing red energy orbs; her red eye-beam blasts a building; he grabs her face and floors her; she rises, roots/tendrils burst from the asphalt and bind him; she floats into the sky and charges a giant red sphere over the city; his horrified face; impact, white-out, red-black silhouette frames; huge crater; she walks to the bound, bleeding man and smiles. No end card in the clip.
+Take-aways: one continuous escalating fight, a power reveal mid-way, a giant final attack, a calm "winner" ending; ~15 strips; constant top caption; model logo on the anime.

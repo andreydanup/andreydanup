@@ -338,3 +338,18 @@ ONLY CHANGE: the hair becomes a wine-red bob, and the outfit becomes the cropped
 
 --- IDENTITY LINE for the video (v18) ---
 a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, a straight chin-length deep wine-red bob with blunt ends, a cropped black long-sleeve school jacket with a short stand-up collar and two brass buttons, a wide black high waistband, a flared black knee-length skirt, opaque dark-brown tights and brown penny loafers
+
+
+=== TSUMUGI v19 — v18 without the cropped jacket, EDIT of the v18 result (Nano Banana 3 edit, attach v18 sheet, 4:3, 4k) ===
+Edit the image: make the girl's school jacket full length instead of cropped.
+CHANGE: the cropped black school jacket becomes a regular-length black school jacket that reaches down to her hips, covering her whole torso and the waist of the skirt, with the same short stand-up collar and a single row of round brass buttons down the front, buttoned closed; the pale grey shirt and the wide waistband are no longer visible; the white shirt cuffs still show at the wrists; the flared black knee-length skirt shows below the jacket hem.
+PRESERVE EXACTLY:
+- her face, eyes, thin rectangular black glasses, the bandage on her right cheek and every expression
+- the wine-red chin-length bob
+- the flared black knee-length skirt, the dark-brown tights and the brown penny loafers
+- her body proportions and the pose in the full-body view
+- the layout of one full-body view on the left and four close-ups on the right, the drawing style, cel shading and light-grey background
+ONLY CHANGE: the cropped jacket becomes a hip-length jacket covering the waist. 100% identical otherwise.
+
+--- IDENTITY LINE for the video (v19) ---
+a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, a straight chin-length deep wine-red bob with blunt ends, a hip-length black long-sleeve school jacket with a short stand-up collar and a row of brass buttons, a flared black knee-length skirt, opaque dark-brown tights and brown penny loafers

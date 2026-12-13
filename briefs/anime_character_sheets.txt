@@ -261,3 +261,24 @@ ONLY CHANGE: the white streak becomes wine-red. 100% identical otherwise.
 
 --- IDENTITY LINE for the video ---
 a tall 19-year-old young woman with a sturdy, full athletic build, wide hips, strong thighs and smooth bare arms, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, short messy layered deep wine-red hair ending just below her ears with a long side-swept fringe, a fitted black sleeveless turtleneck tucked into skin-tight high-waisted black trousers, a wide brown leather belt with a square brass buckle, and black flat ankle boots
+
+
+=== TSUMUGI v15-ALT — ponytail + school-jacket version, EDIT of the v14 result (Nano Banana 3 edit, attach v14 sheet, 4:3, 4k) ===
+From the user's fourth reference:
+- high ponytail with loose side bangs
+- dark stand-collar school jacket
+- calm, bored face
+Kept original: wine-red hair (not green), thin black frames (not purple), a plain black jacket with brass buttons (not the navy uniform).
+Edit the image: change the girl's hairstyle and her outfit, keeping her face and the sheet.
+CHANGE:
+- Hair: her wine-red hair is longer and tied up in a high ponytail at the back of her head with a plain dark hair tie, the ponytail falling to her shoulder blades with flared, slightly spiky ends; long loose side locks hang down both sides of her face to her jaw, and a few uneven strands fall across her forehead. Same deep wine-red colour, the same in all five drawings; the back-of-head view shows the ponytail.
+- Outfit: she wears a slightly loose black long-sleeve school jacket with a short stand-up collar and a single row of plain round brass buttons down the front, buttoned closed, with the collar of the black turtleneck showing at the neck, the sleeves reaching her wrists; slim black trousers and the same black ankle boots. Her arms are covered by the jacket.
+PRESERVE EXACTLY:
+- her face, eyes, thin rectangular black glasses, the bandage on her right cheek and every expression
+- her body proportions and the pose in the full-body view
+- the layout of one full-body view on the left and four close-ups on the right, their positions, sizes and angles
+- the drawing style, line weight, cel shading and flat light-grey background
+ONLY CHANGE: the hairstyle becomes a high ponytail with side locks, and the outfit becomes the black stand-collar school jacket. 100% identical otherwise.
+
+--- IDENTITY LINE for the video (ALT version) ---
+a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, deep wine-red hair in a high ponytail to her shoulder blades with long loose side locks framing her face, a slightly loose black long-sleeve school jacket with a short stand-up collar and a row of round brass buttons over a black turtleneck, slim black trousers and black ankle boots

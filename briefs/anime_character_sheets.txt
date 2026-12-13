@@ -359,3 +359,23 @@ a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp 
 A full-colour character sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart with varied line weight, hard-edged cel shading with deep shadows and crisp highlights, bright clean colours, on a flat light-grey background. Exactly five drawings of the same young woman. On the left 40% of the sheet, one tall full-body front view filling the full height, standing confidently with her weight on one leg, both hands empty and relaxed at her sides, head to feet. On the right 60%, four large head-and-shoulders close-ups in a neat two-by-two grid of equal squares, all at the same scale: front view with a sharp confident grin showing her teeth, left-side profile and right-side profile with a cool calm look, and the back of her head.
 The young woman: a 19-year-old Japanese woman, tall with a sturdy, full athletic build, a defined waist, wide hips, strong thighs and long legs, smooth softly toned arms, a slim sharp face, a pointed chin, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, straight dark brows and a small adhesive bandage on her right cheek. Her hair is a deep, muted wine-red, cut in a straight chin-length bob with blunt, slightly flicked ends, parted a little off-centre, with a few strands falling across her forehead. She wears a hip-length black long-sleeve school jacket with a short stand-up collar and a single row of round brass buttons down the front, buttoned closed, white shirt cuffs showing at the wrists, a flared black knee-length A-line skirt, opaque dark-brown tights and brown penny loafers. Identical in all five drawings.
 Palette of 55% black and charcoal, 25% skin tone and white, 20% wine-red and warm brown. Clean sheet carrying only the five drawings, with empty margins.
+
+
+=== GONJI v9 — priest-robe outfit, EDIT of the v8 sheet (Nano Banana 3 edit, attach gonji_sheet_v8, 4:3, 4k) ===
+Team reference: a tall, calm priest-like figure in a long white wide-sleeved robe with dark sleeve bands, a red high collar underneath and a red sash with a hanging white tassel.
+Kept original (no copy of that character):
+- Gonji's own face, scar and braid
+- one thick black sleeve border instead of stripes
+- a black-and-red braided rope belt instead of the red sash with a white pompom
+Edit the image: change the man's outfit into a long white priest robe, keeping him the same man.
+CHANGE: his open haori and black hakama become a long white robe with very wide hanging sleeves, worn wrapped left over right and falling to his ankles, open in a deep V down his chest so part of his bare muscular chest shows; each wide sleeve ends in one thick black border band with a thin crimson line along its inner edge; under the robe he wears a deep crimson inner kimono with a tall stiff stand-up collar around his neck, its crimson sleeves showing at his wrists; a thick braided rope belt of twisted black and crimson cord is knotted at the front of his waist, its two long ends hanging to his knees; plain white tabi socks and straw sandals. The close-ups show the crimson high collar and the white robe at the shoulders.
+PRESERVE EXACTLY:
+- his face, the square jaw, heavy brow, hooded eyes and the thin scar across the bridge of his nose, and every expression
+- the shaved sides of his head and the long black braid
+- his very tall, heavily muscled build and the pose in the full-body view
+- the layout of one full-body view on the left and four close-ups on the right, their positions, sizes and angles
+- the drawing style, line weight, cel shading and flat light-grey background
+ONLY CHANGE: the outfit becomes the long white wide-sleeved robe with black sleeve borders, the crimson high-collar inner kimono and the black-and-crimson rope belt. 100% identical otherwise.
+
+--- IDENTITY LINE for the video (Gonji v9) ---
+a 34-year-old towering, heavily muscled man with a square jaw, heavy brow, hooded eyes, a thin scar across his nose bridge, shaved sides with one long black braid to his waist, a long white priest robe with very wide sleeves edged in thick black bands, open in a deep V over his bare chest, a crimson inner kimono with a tall stand-up collar, a braided black-and-crimson rope belt with long hanging ends, white tabi socks and straw sandals

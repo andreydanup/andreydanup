@@ -282,3 +282,18 @@ ONLY CHANGE: the hairstyle becomes a high ponytail with side locks, and the outf
 
 --- IDENTITY LINE for the video (ALT version) ---
 a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, deep wine-red hair in a high ponytail to her shoulder blades with long loose side locks framing her face, a slightly loose black long-sleeve school jacket with a short stand-up collar and a row of round brass buttons over a black turtleneck, slim black trousers and black ankle boots
+
+
+=== TSUMUGI v16-ALT — schoolgirl look with a pleated skirt, EDIT of the v15-ALT result (Nano Banana 3 edit, attach v15-ALT sheet, 4:3, 4k) ===
+Edit the image: replace the girl's trousers with a school skirt so she looks like a schoolgirl.
+CHANGE: her slim black trousers become a knee-length black pleated school skirt with crisp even pleats, worn with opaque black tights and the same black ankle boots; the hem of the black stand-collar school jacket sits over the waist of the skirt. The full-body view shows the skirt and tights; the close-ups stay as they are.
+PRESERVE EXACTLY:
+- her face, eyes, thin rectangular black glasses, the bandage on her right cheek and every expression
+- the wine-red high ponytail and side locks
+- the black stand-collar school jacket with brass buttons and the turtleneck collar at the neck
+- her body proportions and the pose in the full-body view
+- the layout of one full-body view on the left and four close-ups on the right, the drawing style, cel shading and light-grey background
+ONLY CHANGE: trousers become a knee-length black pleated skirt with opaque black tights. 100% identical otherwise.
+
+--- IDENTITY LINE for the video (ALT schoolgirl version) ---
+a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, deep wine-red hair in a high ponytail to her shoulder blades with long loose side locks framing her face, a slightly loose black long-sleeve school jacket with a short stand-up collar and a row of round brass buttons over a black turtleneck, a knee-length black pleated school skirt, opaque black tights and black ankle boots

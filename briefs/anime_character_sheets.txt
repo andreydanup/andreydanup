@@ -247,3 +247,17 @@ ONLY CHANGE: hair colour to muted wine-red and a fuller, non-muscular adult buil
 
 --- IDENTITY LINE for the video ---
 a tall 19-year-old young woman with a sturdy, full athletic build, wide hips, strong thighs and smooth bare arms, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, short messy layered deep wine-red hair ending just below her ears with a long side-swept fringe and one white streak, a fitted black sleeveless turtleneck tucked into skin-tight high-waisted black trousers, a wide brown leather belt with a square brass buckle, and black flat ankle boots
+
+
+=== TSUMUGI v14 — EDIT of the v13 result: remove the white streak (Nano Banana 3 edit, attach v13 sheet, 4:3, 4k) ===
+Edit the image: remove the white streak from the girl's hair.
+CHANGE: the pure-white streak in the left side of her fringe becomes the same deep wine-red as the rest of her hair, with the same dark shadows and soft red highlights, so her whole head of hair is one even wine-red colour in all five drawings.
+PRESERVE EXACTLY:
+- her haircut, the side-swept fringe and the shape of every lock of hair
+- her face, eyes, thin rectangular black glasses, the bandage on her right cheek and every expression
+- her body proportions and pose, the black sleeveless turtleneck, the brown leather belt with the brass buckle, the black trousers and the black ankle boots
+- the layout of one full-body view on the left and four close-ups on the right, the drawing style, the cel shading and the light-grey background
+ONLY CHANGE: the white streak becomes wine-red. 100% identical otherwise.
+
+--- IDENTITY LINE for the video ---
+a tall 19-year-old young woman with a sturdy, full athletic build, wide hips, strong thighs and smooth bare arms, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, short messy layered deep wine-red hair ending just below her ears with a long side-swept fringe, a fitted black sleeveless turtleneck tucked into skin-tight high-waisted black trousers, a wide brown leather belt with a square brass buckle, and black flat ankle boots

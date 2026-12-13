@@ -170,3 +170,19 @@ Palette of 50% ink black, 35% charcoal grey and white, 15% pencil yellow and ski
 
 --- IDENTITY LINE for the video (replaces the old girl line) ---
 a 17-year-old slim girl with a narrow sharp face, light freckles across her nose, sharp narrow dark-grey eyes behind large round thick black-framed glasses, a small bandage on her right cheek, long black hair in a messy high bun stuck through with a yellow pencil, loose strands at her face and a side-swept fringe with one white streak, an oversized charcoal-grey cable-knit cardigan over a white shirt with a loose thin black necktie, black wide-leg trousers, white high-top sneakers, and a long black cloth sword bag slung across her back
+
+
+=== TSUMUGI v10 — closer to the reference look: clean, athletic, ponytail, rectangular glasses, fitted uniform (Nano Banana 3, 4:3, 4k, no reference) ===
+v9 rejected (messy, baggy, scruffy). Following the reference's look:
+- neat high ponytail
+- rectangular glasses
+- fitted dark school jacket
+- athletic posture
+- cocky toothy grin
+Kept original so it is not that existing character: black hair with Tsumugi's white streak (not dark green), thin silver half-rim glasses (not red), our own jacket design and cheek bandage. No weapon on the sheet.
+A full-colour character sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart with varied line weight, hard-edged cel shading with deep black shadows and crisp highlights, on a flat light-grey background. Exactly five drawings of the same girl. On the left 40% of the sheet, one tall full-body front view filling the full height, standing upright and relaxed in a neutral pose, both hands empty at her sides, head to feet. On the right 60%, four large head-and-shoulders close-ups in a neat two-by-two grid of equal squares, all at the same scale: front view, left-side profile, right-side profile, and the back of her head showing the ponytail. In the front close-up she wears a wide, confident, toothy grin with sharp eyes; in the other drawings a calm, cool, self-assured expression.
+The girl: a 17-year-old Japanese girl, slim, athletic and toned, with a pretty, sharp face, a pointed chin, sharp grey eyes behind thin rectangular half-rim glasses with silver frames, straight dark brows, and a small adhesive bandage on her right cheek. Her long straight black hair is pulled back into a neat, tight high ponytail that falls to her shoulder blades, with a straight-cut fringe just above her brows carrying one pure-white streak on the left side, and two straight side locks framing her face down to her jaw. She wears a fitted long-sleeved black school jacket with a short stand-up collar and a single column of small silver buttons, crisp white shirt cuffs showing at the wrists, slim straight black trousers and clean white high-top sneakers. Neat, clean and identical in all five drawings.
+Palette of 55% ink black and charcoal, 30% white and cool grey, 15% silver and skin tone. Clean sheet carrying only the five drawings, with empty margins.
+
+--- IDENTITY LINE for the video (v10) ---
+a 17-year-old slim, athletic girl with a pretty, sharp face, sharp grey eyes behind thin rectangular silver half-rim glasses, a small bandage on her right cheek, long black hair in a neat high ponytail with a straight-cut fringe carrying one white streak and two side locks framing her face, a fitted black school jacket with a short stand-up collar and small silver buttons, white shirt cuffs, slim black trousers and white high-top sneakers

@@ -215,3 +215,19 @@ Palette of 55% black and charcoal, 30% skin tone and white, 15% silver and cool 
 
 --- IDENTITY LINE for the video ---
 a 17-year-old athletic girl with lean muscular bare arms, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, short messy layered black hair ending just below her ears with a long side-swept fringe and one white streak, a fitted black sleeveless turtleneck, high-waisted loose black trousers with a black belt and silver buckle, and white high-top sneakers
+
+
+=== TSUMUGI v12 — outfit from the third reference (Nano Banana 3, 4:3, 4k, no reference) ===
+Outfit from the reference:
+- black sleeveless turtleneck
+- brown leather belt with a brass buckle
+- skin-tight high-waisted black trousers
+- black flat ankle boots
+Build: tall, athletic, muscular arms.
+Kept from v11: short black hair with a white streak, thin glasses, cheek bandage, no burn scars.
+A full-colour character sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart with varied line weight, hard-edged cel shading with deep shadows and crisp highlights, bright clean colours, on a flat light-grey background. Exactly five drawings of the same young woman. On the left 40% of the sheet, one tall full-body front view filling the full height, standing confidently with her weight on one leg, both hands empty and relaxed at her sides, head to feet. On the right 60%, four large head-and-shoulders close-ups in a neat two-by-two grid of equal squares, all at the same scale: front view with a sharp confident grin showing her teeth, left-side profile and right-side profile with a cool calm look, and the back of her head.
+The young woman: a 17-year-old Japanese girl, tall and athletic with long legs, a strong toned figure and defined muscular arms, a slim sharp face, a pointed chin, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, straight dark brows and a small adhesive bandage on her right cheek. Her straight black hair is cut short in a messy layered cut that ends just below her ears and is short at the nape, with a long side-swept fringe falling across her forehead and one pure-white streak on the left side of the fringe. She wears a fitted black sleeveless turtleneck top tucked into skin-tight high-waisted black trousers, a wide brown leather belt with a square brass buckle at her waist, and plain black flat ankle boots. Bare arms with smooth clean skin, identical in all five drawings.
+Palette of 60% black and charcoal, 25% skin tone, 15% warm brown and brass. Clean sheet carrying only the five drawings, with empty margins.
+
+--- IDENTITY LINE for the video ---
+a tall 17-year-old athletic girl with defined muscular bare arms, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, short messy layered black hair ending just below her ears with a long side-swept fringe and one white streak, a fitted black sleeveless turtleneck tucked into skin-tight high-waisted black trousers, a wide brown leather belt with a square brass buckle, and black flat ankle boots

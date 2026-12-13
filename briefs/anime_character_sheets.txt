@@ -297,3 +297,23 @@ ONLY CHANGE: trousers become a knee-length black pleated skirt with opaque black
 
 --- IDENTITY LINE for the video (ALT schoolgirl version) ---
 a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, deep wine-red hair in a high ponytail to her shoulder blades with long loose side locks framing her face, a slightly loose black long-sleeve school jacket with a short stand-up collar and a row of round brass buttons over a black turtleneck, a knee-length black pleated school skirt, opaque black tights and black ankle boots
+
+
+=== TSUMUGI v17-ALT — skirt and boots from the fifth reference, EDIT of the v16-ALT result (Nano Banana 3 edit, attach v16-ALT sheet, 4:3, 4k) ===
+Taken from the reference silhouette:
+- a short straight skirt instead of pleats
+- dark tights
+- slouchy mid-calf boots
+Kept: our black stand-collar jacket with brass buttons, wine-red hair, black glasses. The navy uniform with the offset collar and swirl emblem is that character's signature.
+Edit the image: change the girl's skirt and boots.
+CHANGE: the pleated skirt becomes a straight, fitted black school skirt ending just above the knee, with a plain flat front and no pleats, the jacket hem sitting over its waist; the tights become opaque dark-charcoal tights; the ankle boots become black mid-calf leather boots with soft slouchy folds around the shaft and thick brown soles. Visible in the full-body view.
+PRESERVE EXACTLY:
+- her face, eyes, thin rectangular black glasses, the bandage on her right cheek and every expression
+- the wine-red high ponytail and side locks
+- the black stand-collar school jacket with brass buttons and the turtleneck collar at the neck
+- her body proportions and the pose in the full-body view
+- the layout of one full-body view on the left and four close-ups on the right, the drawing style, cel shading and light-grey background
+ONLY CHANGE: straight above-knee skirt, dark-charcoal tights and slouchy mid-calf boots. 100% identical otherwise.
+
+--- IDENTITY LINE for the video (ALT schoolgirl v17) ---
+a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, deep wine-red hair in a high ponytail to her shoulder blades with long loose side locks framing her face, a slightly loose black long-sleeve school jacket with a short stand-up collar and a row of round brass buttons over a black turtleneck, a straight fitted black skirt ending just above the knee, opaque dark-charcoal tights and slouchy black mid-calf boots with brown soles

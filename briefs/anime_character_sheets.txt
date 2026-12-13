@@ -396,3 +396,19 @@ Kept original:
 A full-colour character sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart with varied line weight, hard-edged cel shading with deep shadows and crisp highlights, bright clean colours, on a flat light-grey background. Exactly five drawings of the same man. On the left 40% of the sheet, one tall full-body front view filling the full height, standing calmly in a neutral pose, both hands empty and relaxed at his sides, head to feet. On the right 60%, four large head-and-shoulders close-ups in a neat two-by-two grid of equal squares, all at the same scale with a calm, unreadable expression: front view, left-side profile, right-side profile, and the back of his head showing the ponytail.
 The man: a 40-year-old Japanese man, very tall and lean with long limbs, pale skin, a long narrow face with high cheekbones, calm half-lidded dark eyes, thin straight brows and a small thin mouth. His head is shaved smooth except for one narrow strip of straight black hair running from his forehead back over the crown, tied at the back of his head into a single very long straight ponytail that falls to the backs of his knees. He wears a long white priest robe with very wide hanging sleeves, wrapped left over right and open in a deep V at the chest; each wide sleeve ends in one thick black border band with a thin crimson line along its inner edge. Under the robe is a deep crimson inner kimono with a tall stiff stand-up collar around his neck, its crimson sleeves showing at his wrists. A thick braided rope belt of twisted black and crimson cord is knotted at the front of his waist, its two long ends hanging to his knees. Below the belt the robe parts open at the front and sweeps behind him like a long coat to his ankles, its hem edged with the same thick black border band, showing loose wide black trousers underneath. Plain black slide sandals. Identical in all five drawings.
 Palette of 55% white and pale grey, 30% black, 15% deep crimson. Clean sheet carrying only the five drawings, with empty margins.
+
+
+=== NEW PRIEST CHARACTER — EDIT: add piercings (Nano Banana 3 edit, attach the approved priest sheet, 4:3, 4k) ===
+The team asked for face piercings like a well-known anime villain's. These are original: ear rods, a fine chain, cheekbone studs and a lip ring, with no studs on the nose bridge.
+Edit the image: add black iron piercings to the man's face and ears.
+CHANGE: add matte black iron piercings, drawn the same in every drawing where that side of his face is visible:
+- five short black iron rods through the outer rim of each ear, evenly spaced from top to lobe
+- two small round black iron studs on each cheekbone, just below the outer corner of each eye
+- one thin black iron ring through the centre of his lower lip
+- one fine black iron chain on each side, hanging in a loose curve from the top ear rod to the outer cheekbone stud
+PRESERVE EXACTLY:
+- his face, the shaved head, the narrow strip of black hair and the very long ponytail, his calm half-lidded eyes and every expression
+- the white wide-sleeved robe with black and crimson borders, the crimson high-collar inner kimono, the black-and-crimson rope belt, the wide black trousers and the black sandals
+- his tall lean build and the pose in the full-body view
+- the layout of one full-body view on the left and four close-ups on the right, the drawing style, cel shading and light-grey background
+ONLY CHANGE: add the black iron ear rods, cheekbone studs, lip ring and ear-to-cheek chains. 100% identical otherwise.

@@ -231,3 +231,19 @@ Palette of 60% black and charcoal, 25% skin tone, 15% warm brown and brass. Clea
 
 --- IDENTITY LINE for the video ---
 a tall 17-year-old athletic girl with defined muscular bare arms, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, short messy layered black hair ending just below her ears with a long side-swept fringe and one white streak, a fitted black sleeveless turtleneck tucked into skin-tight high-waisted black trousers, a wide brown leather belt with a square brass buckle, and black flat ankle boots
+
+
+=== TSUMUGI v13 — EDIT of the v12 result: muted red hair, fuller adult build, non-muscular arms (Nano Banana 3 edit, attach v12 sheet, 4:3, 4k) ===
+Edit the image: change the girl's hair colour and her body proportions, keeping everything else.
+CHANGE:
+- Hair colour: her hair becomes a deep, muted wine-red, a dark burgundy with darker shadows and soft red highlights, still the same short messy layered cut with the same side-swept fringe and the same pure-white streak on the left side of the fringe.
+- Body: in the full-body view she becomes a 19-year-old young woman with a sturdier, fuller athletic build, like a strong grown woman instead of a thin teenager: slightly broader shoulders, a fuller torso, a defined waist, wider hips and full strong thighs, with long legs. Her arms are smooth and softly toned, with no visible muscle lines. The same clothes fit the new shape: the black sleeveless turtleneck tucked into the skin-tight high-waisted black trousers.
+PRESERVE EXACTLY:
+- her face, eyes, thin rectangular black glasses, the bandage on her right cheek and every expression (the grin in the front close-up, the calm look in the profiles)
+- the black sleeveless turtleneck, the wide brown leather belt with the square brass buckle, the black trousers and the black ankle boots
+- the layout: one full-body view on the left and the four close-ups on the right, their positions, sizes, poses and angles
+- the drawing style, line weight, cel shading and flat light-grey background
+ONLY CHANGE: hair colour to muted wine-red and a fuller, non-muscular adult build. 100% identical otherwise.
+
+--- IDENTITY LINE for the video ---
+a tall 19-year-old young woman with a sturdy, full athletic build, wide hips, strong thighs and smooth bare arms, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, short messy layered deep wine-red hair ending just below her ears with a long side-swept fringe and one white streak, a fitted black sleeveless turtleneck tucked into skin-tight high-waisted black trousers, a wide brown leather belt with a square brass buckle, and black flat ankle boots

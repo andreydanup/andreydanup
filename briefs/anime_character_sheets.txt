@@ -186,3 +186,18 @@ Palette of 55% ink black and charcoal, 30% white and cool grey, 15% silver and s
 
 --- IDENTITY LINE for the video (v10) ---
 a 17-year-old slim, athletic girl with a pretty, sharp face, sharp grey eyes behind thin rectangular silver half-rim glasses, a small bandage on her right cheek, long black hair in a neat high ponytail with a straight-cut fringe carrying one white streak and two side locks framing her face, a fitted black school jacket with a short stand-up collar and small silver buttons, white shirt cuffs, slim black trousers and white high-top sneakers
+
+
+=== TSUMUGI v10 — closer to the reference vibe, no sword bag (Nano Banana 3, 4:3, 4k, no reference) ===
+Vibe from the reference: a sharp, athletic, confident girl in glasses with a tied-up ponytail and a school-uniform look, plus a cocky grin.
+Kept original so she is not a copy of that character:
+- black hair with a white streak (not dark green)
+- a side-swept fringe (not blunt bangs)
+- thin black frames (not pink/red)
+- a charcoal blazer with a dark-red tie (not a navy high-collar uniform)
+A full-colour character sheet for an original modern dark-fantasy battle anime, drawn in a sharp TV-anime key-visual style: clean confident lineart with varied line weight, hard-edged cel shading with deep shadows and crisp highlights, bright clean colours, on a flat light-grey background. Exactly five drawings of the same girl. On the left 40% of the sheet, one tall full-body front view filling the full height, standing confidently with her weight on one leg, both hands empty and relaxed at her sides, head to feet. On the right 60%, four large head-and-shoulders close-ups in a neat two-by-two grid of equal squares, all at the same scale: front view with a sharp confident grin showing her teeth, left-side profile and right-side profile with a cool calm look, and the back of her head showing the ponytail.
+The girl: a 17-year-old Japanese girl, athletic and toned, with a slim sharp face, a pointed chin, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, straight dark brows and a small adhesive bandage on her right cheek. Her long straight black hair is pulled up into a high tight ponytail that falls to her mid-back, with a neat side-swept fringe and one pure-white streak on the left side of the fringe. She wears a fitted charcoal-grey school blazer with the sleeves pushed up to the elbows, a crisp white collared shirt with a slim dark-red necktie, slim black trousers and white high-top sneakers. Plain clothing with nothing on her back, identical in all five drawings.
+Palette of 45% charcoal grey and black, 35% white and skin tone, 20% dark red. Clean sheet carrying only the five drawings, with empty margins.
+
+--- IDENTITY LINE for the video ---
+a 17-year-old athletic girl with a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, long straight black hair in a high tight ponytail with a side-swept fringe and one white streak, a fitted charcoal-grey school blazer with sleeves pushed up, a white collared shirt with a slim dark-red necktie, slim black trousers and white high-top sneakers

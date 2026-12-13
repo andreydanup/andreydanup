@@ -317,3 +317,24 @@ ONLY CHANGE: straight above-knee skirt, dark-charcoal tights and slouchy mid-cal
 
 --- IDENTITY LINE for the video (ALT schoolgirl v17) ---
 a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, deep wine-red hair in a high ponytail to her shoulder blades with long loose side locks framing her face, a slightly loose black long-sleeve school jacket with a short stand-up collar and a row of round brass buttons over a black turtleneck, a straight fitted black skirt ending just above the knee, opaque dark-charcoal tights and slouchy black mid-calf boots with brown soles
+
+
+=== TSUMUGI v18 — bob + cropped-jacket school uniform, EDIT of the v14 result (Nano Banana 3 edit, attach v14 sheet, 4:3, 4k) ===
+Team reference (sixth): a straight bob and a cropped stand-collar jacket over a high waistband, with a flared knee-length skirt, dark tights and brown loafers.
+Kept original:
+- wine-red hair, not orange-brown
+- thin black glasses and the cheek bandage
+- a black uniform with brass buttons, not the navy JJK uniform
+Edit the image: change the girl's hairstyle and outfit into a schoolgirl look, keeping her face and the sheet.
+CHANGE:
+- Hair: her wine-red hair becomes a straight chin-length bob with blunt, slightly flicked ends, parted a little off-centre, with a few strands falling across her forehead; same deep wine-red colour in all five drawings.
+- Outfit: a cropped black long-sleeve school jacket with a short stand-up collar and two round brass buttons, ending at the bottom of her ribs, with white shirt cuffs showing at the wrists and a pale grey shirt visible below the crop; a wide black high-waisted waistband with two small brass buttons; a flared black knee-length A-line skirt; opaque dark-brown tights; and brown penny loafers. The close-ups show the stand-up collar.
+PRESERVE EXACTLY:
+- her face, eyes, thin rectangular black glasses, the bandage on her right cheek and every expression
+- her body proportions and the pose in the full-body view
+- the layout of one full-body view on the left and four close-ups on the right, their positions, sizes and angles
+- the drawing style, line weight, cel shading and flat light-grey background
+ONLY CHANGE: the hair becomes a wine-red bob, and the outfit becomes the cropped black school jacket, high waistband, flared skirt, brown tights and loafers. 100% identical otherwise.
+
+--- IDENTITY LINE for the video (v18) ---
+a tall 19-year-old young woman with a sturdy, full athletic build, a slim sharp face, sharp narrow dark-grey eyes behind thin rectangular black-framed glasses, a small bandage on her right cheek, a straight chin-length deep wine-red bob with blunt ends, a cropped black long-sleeve school jacket with a short stand-up collar and two brass buttons, a wide black high waistband, a flared black knee-length skirt, opaque dark-brown tights and brown penny loafers

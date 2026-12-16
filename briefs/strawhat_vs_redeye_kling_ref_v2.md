@@ -47,3 +47,15 @@ SETTING: an ancient stone temple bridge spanning a giant waterfall gorge at suns
 Audio: no music at all; no score, no songs, no choir, no instruments. Only the sound of the world and the dialogue: the roar of the waterfall, cawing crows and beating wings, the snap and stretch of rubber limbs, the clang of knives, the whoosh of stretching punches, a crunching headbutt, the hiss of wires and the crackle of black flames, a rubbery balloon pop, crumbling stone and the bridge cracking, crashing water with every hit, the whirr of the spinning fists, a deep ominous hum in the illusion, cracking glass, hissing steam and rapid-fire impacts, stone pillars bursting, a deep resonant roar of blue spirit flame, the rubbery stretch of the giant fist inflating, a colossal impact, the thunder of the waterfall blasting upward, shattering armour, then rain, wind and fading crows. The lines spoken exactly as written, with silence around each.
 Everything stays 2D hand-drawn anime in full colour from the first frame to the last. Long flowing continuous takes with a camera that never stops moving; no quick cuts. Every shot shows a new moment; no action repeats. The spirit warrior is cobalt blue. No blood. No white flashes. No music. Clean picture with no on-screen text, subtitles or logos.
 ```
+
+## ALTERNATIVE ENDINGS (replace the [00:39-00:42] and [00:42-00:45] lines)
+B — cliffhanger:
+```
+[00:39-00:42] Back to full speed: the blue warrior's armour shatters into a storm of blue sparks; both fighters land on rocks on opposite sides of the pool, breathing hard, their clothes torn, and both instantly kick off and charge at each other across the water again.
+[00:42-00:45] Slow motion: the camera pushes in between them as the straw-hat character's fist and the red-eyed character's throwing knife streak toward each other, the water parting below them, and the shot holds on the instant just before they meet.
+```
+C — funny:
+```
+[00:39-00:42] Back to full speed: the blue warrior's armour shatters into a storm of blue sparks; both fighters drop onto the same rock, panting; a huge loud growl comes from the straw-hat character's stomach and he flops onto his back, groaning.
+[00:42-00:45] The red-eyed character sighs, pulls a skewer of sweet dumplings from his sleeve, tosses it to him, places the straw hat on his face and dissolves into a flock of black crows; the straw-hat character sits up, stuffs all the dumplings into his mouth at once and grins with his cheeks puffed out.
+```

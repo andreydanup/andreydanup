@@ -30,5 +30,5 @@ Clean picture with no text, no labels on any objects and no logos.
 
 ## REPLY TO THE CLIENT
 ```
-Got it bro! 🙌 So: a smaller, more traditional pan that doesn't take over the frame, a cozier old-style kitchen, and that cute viral anime look with both characters front and center. Keeping Ojii-chan and Mago-chan as they are, just cuter. Just to be sure, by "span" you mean the pan, right? New version coming your way shortly!
+Okay Tim, noted! I'll revise it 🙏
 ```

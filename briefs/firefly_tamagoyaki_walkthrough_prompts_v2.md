@@ -6,7 +6,7 @@ Lines 4–10 are 79 words, about 32 s of speech, so they are split into 3 genera
 - C = lines 9, 10.
 Grandpa says lines 4/6/7/9 IN FULL on camera. In the editor, the picture cuts to the screen recordings while his voice keeps running (J/L cut).
 Match-cut points for the inserts:
-- A end of W1 (door lattice grid) → INSERT 1;
+- A, after line 4 (straight cut, no push into the door) → INSERT 1;
 - A end (golden egg swirl) / B start (steam) → INSERT 2;
 - B 5–11 s (push into the square pan) → INSERT 3;
 - C 0–7 s (knife slice) → INSERT 4.
@@ -23,7 +23,7 @@ CHARACTER 2, the grandson "Mago-chan": a small, chubby boy of about 5 with a rou
 
 SETTING: a traditional old countryside farmhouse kitchen with an earthen floor, dark smoke-stained wooden beams, strings of dried persimmons hanging from a beam, a paper sliding door with a wooden lattice grid glowing with morning sun, a clay rice stove with a wooden lid, shelves of handmade pottery and a bamboo basket of brown eggs; a small round clay charcoal brazier with a small, well-worn traditional square pan with a wooden handle; on the low wooden counter, a white ceramic bowl.
 
-[00:00-00:08] Medium shot. The grandfather stands in front of the glowing paper sliding door, a few leaves still drifting in the sunbeams, and raises one finger like a wise master teaching a sacred lesson while the grandson listens from his stool, hugging his egg. The grandfather speaks slowly and unhurriedly in a deep, warm, gentle old man's voice, with a small pause after "First,", his moustache moving as he talks: "First, paste the recipe into Firefly AI Assistant and ask for one shot per step." Only after he has finished speaking, the camera slowly pushes past his shoulder into the wooden lattice grid of the sunlit paper door until the grid of glowing paper squares fills the frame.
+[00:00-00:08] Medium shot. The grandfather stands in front of the glowing paper sliding door, a few leaves still drifting in the sunbeams, and raises one finger like a wise master teaching a sacred lesson while the grandson listens from his stool, hugging his egg. The grandfather speaks slowly and unhurriedly in a deep, warm, gentle old man's voice, with a small pause after "First,", his moustache moving as he talks: "First, paste the recipe into Firefly AI Assistant and ask for one shot per step." The camera stays steady on both of them for the whole shot, with only a very slow, gentle drift; it never moves toward the door. End on the grandfather finishing his sentence with a calm, wise smile.
 [00:08-00:12] Medium close-up of the grandson on his stool. Counting the steps slowly, he cutely acts out each one with his whole body, one small gesture per word: he gently pretends to tap his egg, tilts it as if pouring, rolls his little arms around each other, then does a tiny karate chop, his hood wings bouncing. He says in a small, high, eager child's voice, not rushed, with a tiny pause between each step: "Like, crack the eggs, pour, roll, slice?"
 [00:12-00:15] Close-up of the white bowl on the counter. Calmly and slowly, the grandfather cracks one brown egg into it with one hand and the glossy orange yolk plops in, a soft wisp of steam rising from the warm pan behind. He nods once with a proud, gentle smile and says warmly: "Exactly." End on the golden yolk in the bowl.
 
